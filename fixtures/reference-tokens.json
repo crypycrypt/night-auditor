@@ -1,0 +1,15 @@
+{
+  "tokens": [
+    {
+      "symbol": "TEST1",
+      "pairAddress": "0x1234567890abcdef1234567890abcdef12345678",
+      "priceChange": {
+        "h24": 5.5
+      },
+      "liquidity": {
+        "usd": 50000
+      },
+      "pairCreatedAt": "2026-12-22T06:29:44.317Z"
+    }
+  ]
+}
