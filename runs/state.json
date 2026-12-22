@@ -1,8 +1,6 @@
 {
   "completedSteps": [
-    "step-1",
-    "watcher-watcher-1797930156659",
-    "auditor-auditor-1797930156734"
+    "step-1"
   ],
   "watcherHistory": [
     {
@@ -22,6 +20,1056 @@
         "tokenCount": 1
       },
       "findings": []
+    },
+    {
+      "cycleId": "watcher-1797930447338",
+      "timestamp": "2026-12-22T09:07:27.914Z",
+      "dexScreenerData": {
+        "pairCount": 30
+      },
+      "fixtureData": {
+        "tokenCount": 1
+      },
+      "findings": [
+        {
+          "id": "stale-2MtenxrPHEaaDxhnKSzrTmfbHewvEFz76vnFPrjS55WM-1797930447914",
+          "agent": "watcher",
+          "checkName": "stale_timestamps",
+          "rawValues": {
+            "id": "2MtenxrPHEaaDxhnKSzrTmfbHewvEFz76vnFPrjS55WM",
+            "timestamp": 1789568148000,
+            "ageHours": 2322.861087222222
+          },
+          "description": "Stale record detected for 2MtenxrPHEaaDxhnKSzrTmfbHewvEFz76vnFPrjS55WM with age 2322.9 hours",
+          "timestamp": "2026-12-22T09:07:27.914Z",
+          "severity": "low"
+        },
+        {
+          "id": "stale-B4r43w87hnKykZNoe8iMctPt7qMfcX9MJeoH7M1Awuu-1797930447914",
+          "agent": "watcher",
+          "checkName": "stale_timestamps",
+          "rawValues": {
+            "id": "B4r43w87hnKykZNoe8iMctPt7qMfcX9MJeoH7M1Awuu",
+            "timestamp": 1782361984000,
+            "ageHours": 4324.573309444444
+          },
+          "description": "Stale record detected for B4r43w87hnKykZNoe8iMctPt7qMfcX9MJeoH7M1Awuu with age 4324.6 hours",
+          "timestamp": "2026-12-22T09:07:27.914Z",
+          "severity": "low"
+        },
+        {
+          "id": "stale-7j8ah2heKywr4ageTLvHoiKUXkbHaNecBQVXW7iASmWc-1797930447914",
+          "agent": "watcher",
+          "checkName": "stale_timestamps",
+          "rawValues": {
+            "id": "7j8ah2heKywr4ageTLvHoiKUXkbHaNecBQVXW7iASmWc",
+            "timestamp": 1774613722000,
+            "ageHours": 6476.868309444444
+          },
+          "description": "Stale record detected for 7j8ah2heKywr4ageTLvHoiKUXkbHaNecBQVXW7iASmWc with age 6476.9 hours",
+          "timestamp": "2026-12-22T09:07:27.914Z",
+          "severity": "low"
+        },
+        {
+          "id": "stale-61qDwFAznTA6UmWto8B3fXX8GwbLND1ZAc7tjqmL56nC-1797930447914",
+          "agent": "watcher",
+          "checkName": "stale_timestamps",
+          "rawValues": {
+            "id": "61qDwFAznTA6UmWto8B3fXX8GwbLND1ZAc7tjqmL56nC",
+            "timestamp": 1787158651000,
+            "ageHours": 2992.165809444444
+          },
+          "description": "Stale record detected for 61qDwFAznTA6UmWto8B3fXX8GwbLND1ZAc7tjqmL56nC with age 2992.2 hours",
+          "timestamp": "2026-12-22T09:07:27.914Z",
+          "severity": "low"
+        },
+        {
+          "id": "stale-C1AXd2voU7dMNxqs7f7gyfmnvr8A5mLSmL8w3YBfJjBM-1797930447914",
+          "agent": "watcher",
+          "checkName": "stale_timestamps",
+          "rawValues": {
+            "id": "C1AXd2voU7dMNxqs7f7gyfmnvr8A5mLSmL8w3YBfJjBM",
+            "timestamp": 1788537088000,
+            "ageHours": 2609.2666427777776
+          },
+          "description": "Stale record detected for C1AXd2voU7dMNxqs7f7gyfmnvr8A5mLSmL8w3YBfJjBM with age 2609.3 hours",
+          "timestamp": "2026-12-22T09:07:27.914Z",
+          "severity": "low"
+        },
+        {
+          "id": "stale-J3JCfLjp7F4pc9QgqZUJdLsx6Cq4vgfqRQfRiNAfxKk2-1797930447914",
+          "agent": "watcher",
+          "checkName": "stale_timestamps",
+          "rawValues": {
+            "id": "J3JCfLjp7F4pc9QgqZUJdLsx6Cq4vgfqRQfRiNAfxKk2",
+            "timestamp": 1788101807000,
+            "ageHours": 2730.178031666667
+          },
+          "description": "Stale record detected for J3JCfLjp7F4pc9QgqZUJdLsx6Cq4vgfqRQfRiNAfxKk2 with age 2730.2 hours",
+          "timestamp": "2026-12-22T09:07:27.914Z",
+          "severity": "low"
+        },
+        {
+          "id": "stale-BXK44bJqmpdB8BzpjQwe3pjDEmtPMpM3MXEF5qgijVhY-1797930447914",
+          "agent": "watcher",
+          "checkName": "stale_timestamps",
+          "rawValues": {
+            "id": "BXK44bJqmpdB8BzpjQwe3pjDEmtPMpM3MXEF5qgijVhY",
+            "timestamp": 1788670485000,
+            "ageHours": 2572.2119205555555
+          },
+          "description": "Stale record detected for BXK44bJqmpdB8BzpjQwe3pjDEmtPMpM3MXEF5qgijVhY with age 2572.2 hours",
+          "timestamp": "2026-12-22T09:07:27.914Z",
+          "severity": "low"
+        },
+        {
+          "id": "stale-73uF2LhJN4qmYGubsGp2jZ1gXmGR461Mm56qcVqFQKZq-1797930447914",
+          "agent": "watcher",
+          "checkName": "stale_timestamps",
+          "rawValues": {
+            "id": "73uF2LhJN4qmYGubsGp2jZ1gXmGR461Mm56qcVqFQKZq",
+            "timestamp": 1785558017000,
+            "ageHours": 3436.786365
+          },
+          "description": "Stale record detected for 73uF2LhJN4qmYGubsGp2jZ1gXmGR461Mm56qcVqFQKZq with age 3436.8 hours",
+          "timestamp": "2026-12-22T09:07:27.914Z",
+          "severity": "low"
+        },
+        {
+          "id": "stale-G4oKGLV3jpTedszRJ9AZ9xwfsgBkLf4Kz9HR9JTatdU9-1797930447914",
+          "agent": "watcher",
+          "checkName": "stale_timestamps",
+          "rawValues": {
+            "id": "G4oKGLV3jpTedszRJ9AZ9xwfsgBkLf4Kz9HR9JTatdU9",
+            "timestamp": 1783220114000,
+            "ageHours": 4086.203865
+          },
+          "description": "Stale record detected for G4oKGLV3jpTedszRJ9AZ9xwfsgBkLf4Kz9HR9JTatdU9 with age 4086.2 hours",
+          "timestamp": "2026-12-22T09:07:27.914Z",
+          "severity": "low"
+        },
+        {
+          "id": "stale-12XHd4j4g8ZgeAGhYNQNZxihjGF349mhfk1sQ3pSL7i1-1797930447914",
+          "agent": "watcher",
+          "checkName": "stale_timestamps",
+          "rawValues": {
+            "id": "12XHd4j4g8ZgeAGhYNQNZxihjGF349mhfk1sQ3pSL7i1",
+            "timestamp": 1785424954000,
+            "ageHours": 3473.7483094444447
+          },
+          "description": "Stale record detected for 12XHd4j4g8ZgeAGhYNQNZxihjGF349mhfk1sQ3pSL7i1 with age 3473.7 hours",
+          "timestamp": "2026-12-22T09:07:27.914Z",
+          "severity": "low"
+        },
+        {
+          "id": "stale-6ZEQfyMpy386MNu8bsfNqeHzCCGi6U7XpLajcZqMMiz1-1797930447914",
+          "agent": "watcher",
+          "checkName": "stale_timestamps",
+          "rawValues": {
+            "id": "6ZEQfyMpy386MNu8bsfNqeHzCCGi6U7XpLajcZqMMiz1",
+            "timestamp": 1785473805000,
+            "ageHours": 3460.178587222222
+          },
+          "description": "Stale record detected for 6ZEQfyMpy386MNu8bsfNqeHzCCGi6U7XpLajcZqMMiz1 with age 3460.2 hours",
+          "timestamp": "2026-12-22T09:07:27.914Z",
+          "severity": "low"
+        },
+        {
+          "id": "stale-Bw972LKqYYgGJWoE1cnmLq4DurUFPvM2gCgZjJ97tqep-1797930447914",
+          "agent": "watcher",
+          "checkName": "stale_timestamps",
+          "rawValues": {
+            "id": "Bw972LKqYYgGJWoE1cnmLq4DurUFPvM2gCgZjJ97tqep",
+            "timestamp": 1769004124000,
+            "ageHours": 8035.089976111111
+          },
+          "description": "Stale record detected for Bw972LKqYYgGJWoE1cnmLq4DurUFPvM2gCgZjJ97tqep with age 8035.1 hours",
+          "timestamp": "2026-12-22T09:07:27.914Z",
+          "severity": "low"
+        },
+        {
+          "id": "stale-TWNjMgKWAJtdGx5tR1fJNyK76zo1KXcruU-1797930447914",
+          "agent": "watcher",
+          "checkName": "stale_timestamps",
+          "rawValues": {
+            "id": "TWNjMgKWAJtdGx5tR1fJNyK76zo1KXcruU",
+            "timestamp": 1641033534000,
+            "ageHours": 43582.476087222225
+          },
+          "description": "Stale record detected for TWNjMgKWAJtdGx5tR1fJNyK76zo1KXcruU with age 43582.5 hours",
+          "timestamp": "2026-12-22T09:07:27.914Z",
+          "severity": "low"
+        },
+        {
+          "id": "stale-A3Qj2pTqCXzzPQnhSF72GTutrueTQtjXXtfx3UZX4vdH-1797930447914",
+          "agent": "watcher",
+          "checkName": "stale_timestamps",
+          "rawValues": {
+            "id": "A3Qj2pTqCXzzPQnhSF72GTutrueTQtjXXtfx3UZX4vdH",
+            "timestamp": 1793128871000,
+            "ageHours": 1333.771365
+          },
+          "description": "Stale record detected for A3Qj2pTqCXzzPQnhSF72GTutrueTQtjXXtfx3UZX4vdH with age 1333.8 hours",
+          "timestamp": "2026-12-22T09:07:27.914Z",
+          "severity": "low"
+        },
+        {
+          "id": "stale-0x4bE346Cc45646BAfc94B7d1bC9262Ee0E9AcB932-1797930447914",
+          "agent": "watcher",
+          "checkName": "stale_timestamps",
+          "rawValues": {
+            "id": "0x4bE346Cc45646BAfc94B7d1bC9262Ee0E9AcB932",
+            "timestamp": 1691222663000,
+            "ageHours": 29641.051365
+          },
+          "description": "Stale record detected for 0x4bE346Cc45646BAfc94B7d1bC9262Ee0E9AcB932 with age 29641.1 hours",
+          "timestamp": "2026-12-22T09:07:27.914Z",
+          "severity": "low"
+        },
+        {
+          "id": "stale-TP9JNjdEh533AzVowuLMiZGjoNuSHrxaBV-1797930447914",
+          "agent": "watcher",
+          "checkName": "stale_timestamps",
+          "rawValues": {
+            "id": "TP9JNjdEh533AzVowuLMiZGjoNuSHrxaBV",
+            "timestamp": 1641006810000,
+            "ageHours": 43589.89942055556
+          },
+          "description": "Stale record detected for TP9JNjdEh533AzVowuLMiZGjoNuSHrxaBV with age 43589.9 hours",
+          "timestamp": "2026-12-22T09:07:27.914Z",
+          "severity": "low"
+        },
+        {
+          "id": "stale-TQSWbP5ztEBD6nJ1y56mzes9qho86qQHL8-1797930447914",
+          "agent": "watcher",
+          "checkName": "stale_timestamps",
+          "rawValues": {
+            "id": "TQSWbP5ztEBD6nJ1y56mzes9qho86qQHL8",
+            "timestamp": 1756994829000,
+            "ageHours": 11371.005253888889
+          },
+          "description": "Stale record detected for TQSWbP5ztEBD6nJ1y56mzes9qho86qQHL8 with age 11371.0 hours",
+          "timestamp": "2026-12-22T09:07:27.914Z",
+          "severity": "low"
+        },
+        {
+          "id": "stale-TUwjx2hQeSq5wyVAG4uUoKkyfXdQWg9NBd-1797930447914",
+          "agent": "watcher",
+          "checkName": "stale_timestamps",
+          "rawValues": {
+            "id": "TUwjx2hQeSq5wyVAG4uUoKkyfXdQWg9NBd",
+            "timestamp": 1661960583000,
+            "ageHours": 37769.40692055556
+          },
+          "description": "Stale record detected for TUwjx2hQeSq5wyVAG4uUoKkyfXdQWg9NBd with age 37769.4 hours",
+          "timestamp": "2026-12-22T09:07:27.914Z",
+          "severity": "low"
+        },
+        {
+          "id": "stale-0x5518a48ac89b8f3943ce9c5fe8838524a4e0225f4609c280afd28b9597d43cbb-1797930447914",
+          "agent": "watcher",
+          "checkName": "stale_timestamps",
+          "rawValues": {
+            "id": "0x5518a48ac89b8f3943ce9c5fe8838524a4e0225f4609c280afd28b9597d43cbb",
+            "timestamp": 1792612691000,
+            "ageHours": 1477.1546983333333
+          },
+          "description": "Stale record detected for 0x5518a48ac89b8f3943ce9c5fe8838524a4e0225f4609c280afd28b9597d43cbb with age 1477.2 hours",
+          "timestamp": "2026-12-22T09:07:27.914Z",
+          "severity": "low"
+        },
+        {
+          "id": "stale-FNpwwBZGJLHtxC1VFCsuK9yL51jhFd75XeCWMmprkFZ6-1797930447914",
+          "agent": "watcher",
+          "checkName": "stale_timestamps",
+          "rawValues": {
+            "id": "FNpwwBZGJLHtxC1VFCsuK9yL51jhFd75XeCWMmprkFZ6",
+            "timestamp": 1792981505000,
+            "ageHours": 1374.706365
+          },
+          "description": "Stale record detected for FNpwwBZGJLHtxC1VFCsuK9yL51jhFd75XeCWMmprkFZ6 with age 1374.7 hours",
+          "timestamp": "2026-12-22T09:07:27.914Z",
+          "severity": "low"
+        },
+        {
+          "id": "stale-0x7560049E078230EEA64EC13CC41c5C5E8DeA8BA6-1797930447914",
+          "agent": "watcher",
+          "checkName": "stale_timestamps",
+          "rawValues": {
+            "id": "0x7560049E078230EEA64EC13CC41c5C5E8DeA8BA6",
+            "timestamp": 1786637589000,
+            "ageHours": 3136.905253888889
+          },
+          "description": "Stale record detected for 0x7560049E078230EEA64EC13CC41c5C5E8DeA8BA6 with age 3136.9 hours",
+          "timestamp": "2026-12-22T09:07:27.914Z",
+          "severity": "low"
+        },
+        {
+          "id": "stale-6hQBTQiqwh8J1goGw2eQdLauEoPfkbJa6XzsELymevGG-1797930447914",
+          "agent": "watcher",
+          "checkName": "stale_timestamps",
+          "rawValues": {
+            "id": "6hQBTQiqwh8J1goGw2eQdLauEoPfkbJa6XzsELymevGG",
+            "timestamp": 1792446135000,
+            "ageHours": 1523.420253888889
+          },
+          "description": "Stale record detected for 6hQBTQiqwh8J1goGw2eQdLauEoPfkbJa6XzsELymevGG with age 1523.4 hours",
+          "timestamp": "2026-12-22T09:07:27.914Z",
+          "severity": "low"
+        },
+        {
+          "id": "stale-4K8B5gkRgpn98pj7UcdKNnzHt3C8bhhfgUQBvUtPKix4-1797930447914",
+          "agent": "watcher",
+          "checkName": "stale_timestamps",
+          "rawValues": {
+            "id": "4K8B5gkRgpn98pj7UcdKNnzHt3C8bhhfgUQBvUtPKix4",
+            "timestamp": 1792908650000,
+            "ageHours": 1394.943865
+          },
+          "description": "Stale record detected for 4K8B5gkRgpn98pj7UcdKNnzHt3C8bhhfgUQBvUtPKix4 with age 1394.9 hours",
+          "timestamp": "2026-12-22T09:07:27.914Z",
+          "severity": "low"
+        },
+        {
+          "id": "stale-0xd6332d551aBEf41572B03D5BB62ca3A4F9D51869-1797930447914",
+          "agent": "watcher",
+          "checkName": "stale_timestamps",
+          "rawValues": {
+            "id": "0xd6332d551aBEf41572B03D5BB62ca3A4F9D51869",
+            "timestamp": 1678273001000,
+            "ageHours": 33238.17969833333
+          },
+          "description": "Stale record detected for 0xd6332d551aBEf41572B03D5BB62ca3A4F9D51869 with age 33238.2 hours",
+          "timestamp": "2026-12-22T09:07:27.914Z",
+          "severity": "low"
+        },
+        {
+          "id": "stale-0x7e20f0ebB8A056C77423EbB4BCDeB46BBaEAD111-1797930447914",
+          "agent": "watcher",
+          "checkName": "stale_timestamps",
+          "rawValues": {
+            "id": "0x7e20f0ebB8A056C77423EbB4BCDeB46BBaEAD111",
+            "timestamp": 1672128058000,
+            "ageHours": 34945.10830944445
+          },
+          "description": "Stale record detected for 0x7e20f0ebB8A056C77423EbB4BCDeB46BBaEAD111 with age 34945.1 hours",
+          "timestamp": "2026-12-22T09:07:27.914Z",
+          "severity": "low"
+        },
+        {
+          "id": "stale-0xB593E0A2e93864fF5F75689dADE29f5F6DEc64EF-1797930447914",
+          "agent": "watcher",
+          "checkName": "stale_timestamps",
+          "rawValues": {
+            "id": "0xB593E0A2e93864fF5F75689dADE29f5F6DEc64EF",
+            "timestamp": 1677687313000,
+            "ageHours": 33400.870809444445
+          },
+          "description": "Stale record detected for 0xB593E0A2e93864fF5F75689dADE29f5F6DEc64EF with age 33400.9 hours",
+          "timestamp": "2026-12-22T09:07:27.914Z",
+          "severity": "low"
+        }
+      ]
+    },
+    {
+      "cycleId": "watcher-1797930449188",
+      "timestamp": "2026-12-22T09:07:29.335Z",
+      "dexScreenerData": {
+        "pairCount": 30
+      },
+      "fixtureData": {
+        "tokenCount": 1
+      },
+      "findings": [
+        {
+          "id": "stale-2MtenxrPHEaaDxhnKSzrTmfbHewvEFz76vnFPrjS55WM-1797930449334",
+          "agent": "watcher",
+          "checkName": "stale_timestamps",
+          "rawValues": {
+            "id": "2MtenxrPHEaaDxhnKSzrTmfbHewvEFz76vnFPrjS55WM",
+            "timestamp": 1789568148000,
+            "ageHours": 2322.861481666667
+          },
+          "description": "Stale record detected for 2MtenxrPHEaaDxhnKSzrTmfbHewvEFz76vnFPrjS55WM with age 2322.9 hours",
+          "timestamp": "2026-12-22T09:07:29.334Z",
+          "severity": "low"
+        },
+        {
+          "id": "stale-B4r43w87hnKykZNoe8iMctPt7qMfcX9MJeoH7M1Awuu-1797930449334",
+          "agent": "watcher",
+          "checkName": "stale_timestamps",
+          "rawValues": {
+            "id": "B4r43w87hnKykZNoe8iMctPt7qMfcX9MJeoH7M1Awuu",
+            "timestamp": 1782361984000,
+            "ageHours": 4324.573703888889
+          },
+          "description": "Stale record detected for B4r43w87hnKykZNoe8iMctPt7qMfcX9MJeoH7M1Awuu with age 4324.6 hours",
+          "timestamp": "2026-12-22T09:07:29.334Z",
+          "severity": "low"
+        },
+        {
+          "id": "stale-7j8ah2heKywr4ageTLvHoiKUXkbHaNecBQVXW7iASmWc-1797930449334",
+          "agent": "watcher",
+          "checkName": "stale_timestamps",
+          "rawValues": {
+            "id": "7j8ah2heKywr4ageTLvHoiKUXkbHaNecBQVXW7iASmWc",
+            "timestamp": 1774613722000,
+            "ageHours": 6476.868703888889
+          },
+          "description": "Stale record detected for 7j8ah2heKywr4ageTLvHoiKUXkbHaNecBQVXW7iASmWc with age 6476.9 hours",
+          "timestamp": "2026-12-22T09:07:29.334Z",
+          "severity": "low"
+        },
+        {
+          "id": "stale-61qDwFAznTA6UmWto8B3fXX8GwbLND1ZAc7tjqmL56nC-1797930449334",
+          "agent": "watcher",
+          "checkName": "stale_timestamps",
+          "rawValues": {
+            "id": "61qDwFAznTA6UmWto8B3fXX8GwbLND1ZAc7tjqmL56nC",
+            "timestamp": 1787158651000,
+            "ageHours": 2992.166203888889
+          },
+          "description": "Stale record detected for 61qDwFAznTA6UmWto8B3fXX8GwbLND1ZAc7tjqmL56nC with age 2992.2 hours",
+          "timestamp": "2026-12-22T09:07:29.334Z",
+          "severity": "low"
+        },
+        {
+          "id": "stale-C1AXd2voU7dMNxqs7f7gyfmnvr8A5mLSmL8w3YBfJjBM-1797930449334",
+          "agent": "watcher",
+          "checkName": "stale_timestamps",
+          "rawValues": {
+            "id": "C1AXd2voU7dMNxqs7f7gyfmnvr8A5mLSmL8w3YBfJjBM",
+            "timestamp": 1788537088000,
+            "ageHours": 2609.2670372222224
+          },
+          "description": "Stale record detected for C1AXd2voU7dMNxqs7f7gyfmnvr8A5mLSmL8w3YBfJjBM with age 2609.3 hours",
+          "timestamp": "2026-12-22T09:07:29.334Z",
+          "severity": "low"
+        },
+        {
+          "id": "stale-J3JCfLjp7F4pc9QgqZUJdLsx6Cq4vgfqRQfRiNAfxKk2-1797930449334",
+          "agent": "watcher",
+          "checkName": "stale_timestamps",
+          "rawValues": {
+            "id": "J3JCfLjp7F4pc9QgqZUJdLsx6Cq4vgfqRQfRiNAfxKk2",
+            "timestamp": 1788101807000,
+            "ageHours": 2730.178426111111
+          },
+          "description": "Stale record detected for J3JCfLjp7F4pc9QgqZUJdLsx6Cq4vgfqRQfRiNAfxKk2 with age 2730.2 hours",
+          "timestamp": "2026-12-22T09:07:29.334Z",
+          "severity": "low"
+        },
+        {
+          "id": "stale-BXK44bJqmpdB8BzpjQwe3pjDEmtPMpM3MXEF5qgijVhY-1797930449334",
+          "agent": "watcher",
+          "checkName": "stale_timestamps",
+          "rawValues": {
+            "id": "BXK44bJqmpdB8BzpjQwe3pjDEmtPMpM3MXEF5qgijVhY",
+            "timestamp": 1788670485000,
+            "ageHours": 2572.212315
+          },
+          "description": "Stale record detected for BXK44bJqmpdB8BzpjQwe3pjDEmtPMpM3MXEF5qgijVhY with age 2572.2 hours",
+          "timestamp": "2026-12-22T09:07:29.334Z",
+          "severity": "low"
+        },
+        {
+          "id": "stale-73uF2LhJN4qmYGubsGp2jZ1gXmGR461Mm56qcVqFQKZq-1797930449334",
+          "agent": "watcher",
+          "checkName": "stale_timestamps",
+          "rawValues": {
+            "id": "73uF2LhJN4qmYGubsGp2jZ1gXmGR461Mm56qcVqFQKZq",
+            "timestamp": 1785558017000,
+            "ageHours": 3436.7867594444447
+          },
+          "description": "Stale record detected for 73uF2LhJN4qmYGubsGp2jZ1gXmGR461Mm56qcVqFQKZq with age 3436.8 hours",
+          "timestamp": "2026-12-22T09:07:29.334Z",
+          "severity": "low"
+        },
+        {
+          "id": "stale-G4oKGLV3jpTedszRJ9AZ9xwfsgBkLf4Kz9HR9JTatdU9-1797930449334",
+          "agent": "watcher",
+          "checkName": "stale_timestamps",
+          "rawValues": {
+            "id": "G4oKGLV3jpTedszRJ9AZ9xwfsgBkLf4Kz9HR9JTatdU9",
+            "timestamp": 1783220114000,
+            "ageHours": 4086.2042594444442
+          },
+          "description": "Stale record detected for G4oKGLV3jpTedszRJ9AZ9xwfsgBkLf4Kz9HR9JTatdU9 with age 4086.2 hours",
+          "timestamp": "2026-12-22T09:07:29.334Z",
+          "severity": "low"
+        },
+        {
+          "id": "stale-12XHd4j4g8ZgeAGhYNQNZxihjGF349mhfk1sQ3pSL7i1-1797930449334",
+          "agent": "watcher",
+          "checkName": "stale_timestamps",
+          "rawValues": {
+            "id": "12XHd4j4g8ZgeAGhYNQNZxihjGF349mhfk1sQ3pSL7i1",
+            "timestamp": 1785424954000,
+            "ageHours": 3473.748703888889
+          },
+          "description": "Stale record detected for 12XHd4j4g8ZgeAGhYNQNZxihjGF349mhfk1sQ3pSL7i1 with age 3473.7 hours",
+          "timestamp": "2026-12-22T09:07:29.334Z",
+          "severity": "low"
+        },
+        {
+          "id": "stale-6ZEQfyMpy386MNu8bsfNqeHzCCGi6U7XpLajcZqMMiz1-1797930449334",
+          "agent": "watcher",
+          "checkName": "stale_timestamps",
+          "rawValues": {
+            "id": "6ZEQfyMpy386MNu8bsfNqeHzCCGi6U7XpLajcZqMMiz1",
+            "timestamp": 1785473805000,
+            "ageHours": 3460.1789816666665
+          },
+          "description": "Stale record detected for 6ZEQfyMpy386MNu8bsfNqeHzCCGi6U7XpLajcZqMMiz1 with age 3460.2 hours",
+          "timestamp": "2026-12-22T09:07:29.334Z",
+          "severity": "low"
+        },
+        {
+          "id": "stale-Bw972LKqYYgGJWoE1cnmLq4DurUFPvM2gCgZjJ97tqep-1797930449334",
+          "agent": "watcher",
+          "checkName": "stale_timestamps",
+          "rawValues": {
+            "id": "Bw972LKqYYgGJWoE1cnmLq4DurUFPvM2gCgZjJ97tqep",
+            "timestamp": 1769004124000,
+            "ageHours": 8035.090370555556
+          },
+          "description": "Stale record detected for Bw972LKqYYgGJWoE1cnmLq4DurUFPvM2gCgZjJ97tqep with age 8035.1 hours",
+          "timestamp": "2026-12-22T09:07:29.334Z",
+          "severity": "low"
+        },
+        {
+          "id": "stale-TWNjMgKWAJtdGx5tR1fJNyK76zo1KXcruU-1797930449334",
+          "agent": "watcher",
+          "checkName": "stale_timestamps",
+          "rawValues": {
+            "id": "TWNjMgKWAJtdGx5tR1fJNyK76zo1KXcruU",
+            "timestamp": 1641033534000,
+            "ageHours": 43582.476481666665
+          },
+          "description": "Stale record detected for TWNjMgKWAJtdGx5tR1fJNyK76zo1KXcruU with age 43582.5 hours",
+          "timestamp": "2026-12-22T09:07:29.334Z",
+          "severity": "low"
+        },
+        {
+          "id": "stale-A3Qj2pTqCXzzPQnhSF72GTutrueTQtjXXtfx3UZX4vdH-1797930449334",
+          "agent": "watcher",
+          "checkName": "stale_timestamps",
+          "rawValues": {
+            "id": "A3Qj2pTqCXzzPQnhSF72GTutrueTQtjXXtfx3UZX4vdH",
+            "timestamp": 1793128871000,
+            "ageHours": 1333.7717594444443
+          },
+          "description": "Stale record detected for A3Qj2pTqCXzzPQnhSF72GTutrueTQtjXXtfx3UZX4vdH with age 1333.8 hours",
+          "timestamp": "2026-12-22T09:07:29.334Z",
+          "severity": "low"
+        },
+        {
+          "id": "stale-0x4bE346Cc45646BAfc94B7d1bC9262Ee0E9AcB932-1797930449334",
+          "agent": "watcher",
+          "checkName": "stale_timestamps",
+          "rawValues": {
+            "id": "0x4bE346Cc45646BAfc94B7d1bC9262Ee0E9AcB932",
+            "timestamp": 1691222663000,
+            "ageHours": 29641.051759444443
+          },
+          "description": "Stale record detected for 0x4bE346Cc45646BAfc94B7d1bC9262Ee0E9AcB932 with age 29641.1 hours",
+          "timestamp": "2026-12-22T09:07:29.334Z",
+          "severity": "low"
+        },
+        {
+          "id": "stale-TP9JNjdEh533AzVowuLMiZGjoNuSHrxaBV-1797930449334",
+          "agent": "watcher",
+          "checkName": "stale_timestamps",
+          "rawValues": {
+            "id": "TP9JNjdEh533AzVowuLMiZGjoNuSHrxaBV",
+            "timestamp": 1641006810000,
+            "ageHours": 43589.899815
+          },
+          "description": "Stale record detected for TP9JNjdEh533AzVowuLMiZGjoNuSHrxaBV with age 43589.9 hours",
+          "timestamp": "2026-12-22T09:07:29.334Z",
+          "severity": "low"
+        },
+        {
+          "id": "stale-TQSWbP5ztEBD6nJ1y56mzes9qho86qQHL8-1797930449334",
+          "agent": "watcher",
+          "checkName": "stale_timestamps",
+          "rawValues": {
+            "id": "TQSWbP5ztEBD6nJ1y56mzes9qho86qQHL8",
+            "timestamp": 1756994829000,
+            "ageHours": 11371.005648333334
+          },
+          "description": "Stale record detected for TQSWbP5ztEBD6nJ1y56mzes9qho86qQHL8 with age 11371.0 hours",
+          "timestamp": "2026-12-22T09:07:29.334Z",
+          "severity": "low"
+        },
+        {
+          "id": "stale-TUwjx2hQeSq5wyVAG4uUoKkyfXdQWg9NBd-1797930449334",
+          "agent": "watcher",
+          "checkName": "stale_timestamps",
+          "rawValues": {
+            "id": "TUwjx2hQeSq5wyVAG4uUoKkyfXdQWg9NBd",
+            "timestamp": 1661960583000,
+            "ageHours": 37769.407315
+          },
+          "description": "Stale record detected for TUwjx2hQeSq5wyVAG4uUoKkyfXdQWg9NBd with age 37769.4 hours",
+          "timestamp": "2026-12-22T09:07:29.334Z",
+          "severity": "low"
+        },
+        {
+          "id": "stale-0x5518a48ac89b8f3943ce9c5fe8838524a4e0225f4609c280afd28b9597d43cbb-1797930449334",
+          "agent": "watcher",
+          "checkName": "stale_timestamps",
+          "rawValues": {
+            "id": "0x5518a48ac89b8f3943ce9c5fe8838524a4e0225f4609c280afd28b9597d43cbb",
+            "timestamp": 1792612691000,
+            "ageHours": 1477.1550927777778
+          },
+          "description": "Stale record detected for 0x5518a48ac89b8f3943ce9c5fe8838524a4e0225f4609c280afd28b9597d43cbb with age 1477.2 hours",
+          "timestamp": "2026-12-22T09:07:29.334Z",
+          "severity": "low"
+        },
+        {
+          "id": "stale-FNpwwBZGJLHtxC1VFCsuK9yL51jhFd75XeCWMmprkFZ6-1797930449334",
+          "agent": "watcher",
+          "checkName": "stale_timestamps",
+          "rawValues": {
+            "id": "FNpwwBZGJLHtxC1VFCsuK9yL51jhFd75XeCWMmprkFZ6",
+            "timestamp": 1792981505000,
+            "ageHours": 1374.7067594444445
+          },
+          "description": "Stale record detected for FNpwwBZGJLHtxC1VFCsuK9yL51jhFd75XeCWMmprkFZ6 with age 1374.7 hours",
+          "timestamp": "2026-12-22T09:07:29.334Z",
+          "severity": "low"
+        },
+        {
+          "id": "stale-0x7560049E078230EEA64EC13CC41c5C5E8DeA8BA6-1797930449334",
+          "agent": "watcher",
+          "checkName": "stale_timestamps",
+          "rawValues": {
+            "id": "0x7560049E078230EEA64EC13CC41c5C5E8DeA8BA6",
+            "timestamp": 1786637589000,
+            "ageHours": 3136.9056483333334
+          },
+          "description": "Stale record detected for 0x7560049E078230EEA64EC13CC41c5C5E8DeA8BA6 with age 3136.9 hours",
+          "timestamp": "2026-12-22T09:07:29.334Z",
+          "severity": "low"
+        },
+        {
+          "id": "stale-6hQBTQiqwh8J1goGw2eQdLauEoPfkbJa6XzsELymevGG-1797930449334",
+          "agent": "watcher",
+          "checkName": "stale_timestamps",
+          "rawValues": {
+            "id": "6hQBTQiqwh8J1goGw2eQdLauEoPfkbJa6XzsELymevGG",
+            "timestamp": 1792446135000,
+            "ageHours": 1523.4206483333332
+          },
+          "description": "Stale record detected for 6hQBTQiqwh8J1goGw2eQdLauEoPfkbJa6XzsELymevGG with age 1523.4 hours",
+          "timestamp": "2026-12-22T09:07:29.334Z",
+          "severity": "low"
+        },
+        {
+          "id": "stale-4K8B5gkRgpn98pj7UcdKNnzHt3C8bhhfgUQBvUtPKix4-1797930449334",
+          "agent": "watcher",
+          "checkName": "stale_timestamps",
+          "rawValues": {
+            "id": "4K8B5gkRgpn98pj7UcdKNnzHt3C8bhhfgUQBvUtPKix4",
+            "timestamp": 1792908650000,
+            "ageHours": 1394.9442594444445
+          },
+          "description": "Stale record detected for 4K8B5gkRgpn98pj7UcdKNnzHt3C8bhhfgUQBvUtPKix4 with age 1394.9 hours",
+          "timestamp": "2026-12-22T09:07:29.334Z",
+          "severity": "low"
+        },
+        {
+          "id": "stale-0xd6332d551aBEf41572B03D5BB62ca3A4F9D51869-1797930449334",
+          "agent": "watcher",
+          "checkName": "stale_timestamps",
+          "rawValues": {
+            "id": "0xd6332d551aBEf41572B03D5BB62ca3A4F9D51869",
+            "timestamp": 1678273001000,
+            "ageHours": 33238.18009277778
+          },
+          "description": "Stale record detected for 0xd6332d551aBEf41572B03D5BB62ca3A4F9D51869 with age 33238.2 hours",
+          "timestamp": "2026-12-22T09:07:29.334Z",
+          "severity": "low"
+        },
+        {
+          "id": "stale-0x7e20f0ebB8A056C77423EbB4BCDeB46BBaEAD111-1797930449334",
+          "agent": "watcher",
+          "checkName": "stale_timestamps",
+          "rawValues": {
+            "id": "0x7e20f0ebB8A056C77423EbB4BCDeB46BBaEAD111",
+            "timestamp": 1672128058000,
+            "ageHours": 34945.10870388889
+          },
+          "description": "Stale record detected for 0x7e20f0ebB8A056C77423EbB4BCDeB46BBaEAD111 with age 34945.1 hours",
+          "timestamp": "2026-12-22T09:07:29.334Z",
+          "severity": "low"
+        },
+        {
+          "id": "stale-0xB593E0A2e93864fF5F75689dADE29f5F6DEc64EF-1797930449334",
+          "agent": "watcher",
+          "checkName": "stale_timestamps",
+          "rawValues": {
+            "id": "0xB593E0A2e93864fF5F75689dADE29f5F6DEc64EF",
+            "timestamp": 1677687313000,
+            "ageHours": 33400.87120388889
+          },
+          "description": "Stale record detected for 0xB593E0A2e93864fF5F75689dADE29f5F6DEc64EF with age 33400.9 hours",
+          "timestamp": "2026-12-22T09:07:29.334Z",
+          "severity": "low"
+        }
+      ]
+    },
+    {
+      "cycleId": "watcher-1797930461710",
+      "timestamp": "2026-12-22T09:07:41.886Z",
+      "dexScreenerData": {
+        "pairCount": 30
+      },
+      "fixtureData": {
+        "tokenCount": 1
+      },
+      "findings": [
+        {
+          "id": "stale-2MtenxrPHEaaDxhnKSzrTmfbHewvEFz76vnFPrjS55WM-1797930461886",
+          "agent": "watcher",
+          "checkName": "stale_timestamps",
+          "rawValues": {
+            "id": "2MtenxrPHEaaDxhnKSzrTmfbHewvEFz76vnFPrjS55WM",
+            "timestamp": 1789568148000,
+            "ageHours": 2322.8649683333333
+          },
+          "description": "Stale record detected for 2MtenxrPHEaaDxhnKSzrTmfbHewvEFz76vnFPrjS55WM with age 2322.9 hours",
+          "timestamp": "2026-12-22T09:07:41.886Z",
+          "severity": "low"
+        },
+        {
+          "id": "stale-B4r43w87hnKykZNoe8iMctPt7qMfcX9MJeoH7M1Awuu-1797930461886",
+          "agent": "watcher",
+          "checkName": "stale_timestamps",
+          "rawValues": {
+            "id": "B4r43w87hnKykZNoe8iMctPt7qMfcX9MJeoH7M1Awuu",
+            "timestamp": 1782361984000,
+            "ageHours": 4324.577190555556
+          },
+          "description": "Stale record detected for B4r43w87hnKykZNoe8iMctPt7qMfcX9MJeoH7M1Awuu with age 4324.6 hours",
+          "timestamp": "2026-12-22T09:07:41.886Z",
+          "severity": "low"
+        },
+        {
+          "id": "stale-7j8ah2heKywr4ageTLvHoiKUXkbHaNecBQVXW7iASmWc-1797930461886",
+          "agent": "watcher",
+          "checkName": "stale_timestamps",
+          "rawValues": {
+            "id": "7j8ah2heKywr4ageTLvHoiKUXkbHaNecBQVXW7iASmWc",
+            "timestamp": 1774613722000,
+            "ageHours": 6476.872190555556
+          },
+          "description": "Stale record detected for 7j8ah2heKywr4ageTLvHoiKUXkbHaNecBQVXW7iASmWc with age 6476.9 hours",
+          "timestamp": "2026-12-22T09:07:41.886Z",
+          "severity": "low"
+        },
+        {
+          "id": "stale-61qDwFAznTA6UmWto8B3fXX8GwbLND1ZAc7tjqmL56nC-1797930461886",
+          "agent": "watcher",
+          "checkName": "stale_timestamps",
+          "rawValues": {
+            "id": "61qDwFAznTA6UmWto8B3fXX8GwbLND1ZAc7tjqmL56nC",
+            "timestamp": 1787158651000,
+            "ageHours": 2992.1696905555555
+          },
+          "description": "Stale record detected for 61qDwFAznTA6UmWto8B3fXX8GwbLND1ZAc7tjqmL56nC with age 2992.2 hours",
+          "timestamp": "2026-12-22T09:07:41.886Z",
+          "severity": "low"
+        },
+        {
+          "id": "stale-C1AXd2voU7dMNxqs7f7gyfmnvr8A5mLSmL8w3YBfJjBM-1797930461886",
+          "agent": "watcher",
+          "checkName": "stale_timestamps",
+          "rawValues": {
+            "id": "C1AXd2voU7dMNxqs7f7gyfmnvr8A5mLSmL8w3YBfJjBM",
+            "timestamp": 1788537088000,
+            "ageHours": 2609.270523888889
+          },
+          "description": "Stale record detected for C1AXd2voU7dMNxqs7f7gyfmnvr8A5mLSmL8w3YBfJjBM with age 2609.3 hours",
+          "timestamp": "2026-12-22T09:07:41.886Z",
+          "severity": "low"
+        },
+        {
+          "id": "stale-J3JCfLjp7F4pc9QgqZUJdLsx6Cq4vgfqRQfRiNAfxKk2-1797930461886",
+          "agent": "watcher",
+          "checkName": "stale_timestamps",
+          "rawValues": {
+            "id": "J3JCfLjp7F4pc9QgqZUJdLsx6Cq4vgfqRQfRiNAfxKk2",
+            "timestamp": 1788101807000,
+            "ageHours": 2730.1819127777776
+          },
+          "description": "Stale record detected for J3JCfLjp7F4pc9QgqZUJdLsx6Cq4vgfqRQfRiNAfxKk2 with age 2730.2 hours",
+          "timestamp": "2026-12-22T09:07:41.886Z",
+          "severity": "low"
+        },
+        {
+          "id": "stale-BXK44bJqmpdB8BzpjQwe3pjDEmtPMpM3MXEF5qgijVhY-1797930461886",
+          "agent": "watcher",
+          "checkName": "stale_timestamps",
+          "rawValues": {
+            "id": "BXK44bJqmpdB8BzpjQwe3pjDEmtPMpM3MXEF5qgijVhY",
+            "timestamp": 1788670485000,
+            "ageHours": 2572.2158016666667
+          },
+          "description": "Stale record detected for BXK44bJqmpdB8BzpjQwe3pjDEmtPMpM3MXEF5qgijVhY with age 2572.2 hours",
+          "timestamp": "2026-12-22T09:07:41.886Z",
+          "severity": "low"
+        },
+        {
+          "id": "stale-73uF2LhJN4qmYGubsGp2jZ1gXmGR461Mm56qcVqFQKZq-1797930461886",
+          "agent": "watcher",
+          "checkName": "stale_timestamps",
+          "rawValues": {
+            "id": "73uF2LhJN4qmYGubsGp2jZ1gXmGR461Mm56qcVqFQKZq",
+            "timestamp": 1785558017000,
+            "ageHours": 3436.790246111111
+          },
+          "description": "Stale record detected for 73uF2LhJN4qmYGubsGp2jZ1gXmGR461Mm56qcVqFQKZq with age 3436.8 hours",
+          "timestamp": "2026-12-22T09:07:41.886Z",
+          "severity": "low"
+        },
+        {
+          "id": "stale-G4oKGLV3jpTedszRJ9AZ9xwfsgBkLf4Kz9HR9JTatdU9-1797930461886",
+          "agent": "watcher",
+          "checkName": "stale_timestamps",
+          "rawValues": {
+            "id": "G4oKGLV3jpTedszRJ9AZ9xwfsgBkLf4Kz9HR9JTatdU9",
+            "timestamp": 1783220114000,
+            "ageHours": 4086.207746111111
+          },
+          "description": "Stale record detected for G4oKGLV3jpTedszRJ9AZ9xwfsgBkLf4Kz9HR9JTatdU9 with age 4086.2 hours",
+          "timestamp": "2026-12-22T09:07:41.886Z",
+          "severity": "low"
+        },
+        {
+          "id": "stale-12XHd4j4g8ZgeAGhYNQNZxihjGF349mhfk1sQ3pSL7i1-1797930461886",
+          "agent": "watcher",
+          "checkName": "stale_timestamps",
+          "rawValues": {
+            "id": "12XHd4j4g8ZgeAGhYNQNZxihjGF349mhfk1sQ3pSL7i1",
+            "timestamp": 1785424954000,
+            "ageHours": 3473.7521905555554
+          },
+          "description": "Stale record detected for 12XHd4j4g8ZgeAGhYNQNZxihjGF349mhfk1sQ3pSL7i1 with age 3473.8 hours",
+          "timestamp": "2026-12-22T09:07:41.886Z",
+          "severity": "low"
+        },
+        {
+          "id": "stale-6ZEQfyMpy386MNu8bsfNqeHzCCGi6U7XpLajcZqMMiz1-1797930461886",
+          "agent": "watcher",
+          "checkName": "stale_timestamps",
+          "rawValues": {
+            "id": "6ZEQfyMpy386MNu8bsfNqeHzCCGi6U7XpLajcZqMMiz1",
+            "timestamp": 1785473805000,
+            "ageHours": 3460.1824683333334
+          },
+          "description": "Stale record detected for 6ZEQfyMpy386MNu8bsfNqeHzCCGi6U7XpLajcZqMMiz1 with age 3460.2 hours",
+          "timestamp": "2026-12-22T09:07:41.886Z",
+          "severity": "low"
+        },
+        {
+          "id": "stale-Bw972LKqYYgGJWoE1cnmLq4DurUFPvM2gCgZjJ97tqep-1797930461886",
+          "agent": "watcher",
+          "checkName": "stale_timestamps",
+          "rawValues": {
+            "id": "Bw972LKqYYgGJWoE1cnmLq4DurUFPvM2gCgZjJ97tqep",
+            "timestamp": 1769004124000,
+            "ageHours": 8035.093857222222
+          },
+          "description": "Stale record detected for Bw972LKqYYgGJWoE1cnmLq4DurUFPvM2gCgZjJ97tqep with age 8035.1 hours",
+          "timestamp": "2026-12-22T09:07:41.886Z",
+          "severity": "low"
+        },
+        {
+          "id": "stale-TWNjMgKWAJtdGx5tR1fJNyK76zo1KXcruU-1797930461886",
+          "agent": "watcher",
+          "checkName": "stale_timestamps",
+          "rawValues": {
+            "id": "TWNjMgKWAJtdGx5tR1fJNyK76zo1KXcruU",
+            "timestamp": 1641033534000,
+            "ageHours": 43582.47996833333
+          },
+          "description": "Stale record detected for TWNjMgKWAJtdGx5tR1fJNyK76zo1KXcruU with age 43582.5 hours",
+          "timestamp": "2026-12-22T09:07:41.886Z",
+          "severity": "low"
+        },
+        {
+          "id": "stale-A3Qj2pTqCXzzPQnhSF72GTutrueTQtjXXtfx3UZX4vdH-1797930461886",
+          "agent": "watcher",
+          "checkName": "stale_timestamps",
+          "rawValues": {
+            "id": "A3Qj2pTqCXzzPQnhSF72GTutrueTQtjXXtfx3UZX4vdH",
+            "timestamp": 1793128871000,
+            "ageHours": 1333.775246111111
+          },
+          "description": "Stale record detected for A3Qj2pTqCXzzPQnhSF72GTutrueTQtjXXtfx3UZX4vdH with age 1333.8 hours",
+          "timestamp": "2026-12-22T09:07:41.886Z",
+          "severity": "low"
+        },
+        {
+          "id": "stale-0x4bE346Cc45646BAfc94B7d1bC9262Ee0E9AcB932-1797930461886",
+          "agent": "watcher",
+          "checkName": "stale_timestamps",
+          "rawValues": {
+            "id": "0x4bE346Cc45646BAfc94B7d1bC9262Ee0E9AcB932",
+            "timestamp": 1691222663000,
+            "ageHours": 29641.05524611111
+          },
+          "description": "Stale record detected for 0x4bE346Cc45646BAfc94B7d1bC9262Ee0E9AcB932 with age 29641.1 hours",
+          "timestamp": "2026-12-22T09:07:41.886Z",
+          "severity": "low"
+        },
+        {
+          "id": "stale-TP9JNjdEh533AzVowuLMiZGjoNuSHrxaBV-1797930461886",
+          "agent": "watcher",
+          "checkName": "stale_timestamps",
+          "rawValues": {
+            "id": "TP9JNjdEh533AzVowuLMiZGjoNuSHrxaBV",
+            "timestamp": 1641006810000,
+            "ageHours": 43589.903301666665
+          },
+          "description": "Stale record detected for TP9JNjdEh533AzVowuLMiZGjoNuSHrxaBV with age 43589.9 hours",
+          "timestamp": "2026-12-22T09:07:41.886Z",
+          "severity": "low"
+        },
+        {
+          "id": "stale-TQSWbP5ztEBD6nJ1y56mzes9qho86qQHL8-1797930461886",
+          "agent": "watcher",
+          "checkName": "stale_timestamps",
+          "rawValues": {
+            "id": "TQSWbP5ztEBD6nJ1y56mzes9qho86qQHL8",
+            "timestamp": 1756994829000,
+            "ageHours": 11371.009135
+          },
+          "description": "Stale record detected for TQSWbP5ztEBD6nJ1y56mzes9qho86qQHL8 with age 11371.0 hours",
+          "timestamp": "2026-12-22T09:07:41.886Z",
+          "severity": "low"
+        },
+        {
+          "id": "stale-TUwjx2hQeSq5wyVAG4uUoKkyfXdQWg9NBd-1797930461886",
+          "agent": "watcher",
+          "checkName": "stale_timestamps",
+          "rawValues": {
+            "id": "TUwjx2hQeSq5wyVAG4uUoKkyfXdQWg9NBd",
+            "timestamp": 1661960583000,
+            "ageHours": 37769.410801666665
+          },
+          "description": "Stale record detected for TUwjx2hQeSq5wyVAG4uUoKkyfXdQWg9NBd with age 37769.4 hours",
+          "timestamp": "2026-12-22T09:07:41.886Z",
+          "severity": "low"
+        },
+        {
+          "id": "stale-0x5518a48ac89b8f3943ce9c5fe8838524a4e0225f4609c280afd28b9597d43cbb-1797930461886",
+          "agent": "watcher",
+          "checkName": "stale_timestamps",
+          "rawValues": {
+            "id": "0x5518a48ac89b8f3943ce9c5fe8838524a4e0225f4609c280afd28b9597d43cbb",
+            "timestamp": 1792612691000,
+            "ageHours": 1477.1585794444445
+          },
+          "description": "Stale record detected for 0x5518a48ac89b8f3943ce9c5fe8838524a4e0225f4609c280afd28b9597d43cbb with age 1477.2 hours",
+          "timestamp": "2026-12-22T09:07:41.886Z",
+          "severity": "low"
+        },
+        {
+          "id": "stale-FNpwwBZGJLHtxC1VFCsuK9yL51jhFd75XeCWMmprkFZ6-1797930461886",
+          "agent": "watcher",
+          "checkName": "stale_timestamps",
+          "rawValues": {
+            "id": "FNpwwBZGJLHtxC1VFCsuK9yL51jhFd75XeCWMmprkFZ6",
+            "timestamp": 1792981505000,
+            "ageHours": 1374.710246111111
+          },
+          "description": "Stale record detected for FNpwwBZGJLHtxC1VFCsuK9yL51jhFd75XeCWMmprkFZ6 with age 1374.7 hours",
+          "timestamp": "2026-12-22T09:07:41.886Z",
+          "severity": "low"
+        },
+        {
+          "id": "stale-0x7560049E078230EEA64EC13CC41c5C5E8DeA8BA6-1797930461886",
+          "agent": "watcher",
+          "checkName": "stale_timestamps",
+          "rawValues": {
+            "id": "0x7560049E078230EEA64EC13CC41c5C5E8DeA8BA6",
+            "timestamp": 1786637589000,
+            "ageHours": 3136.909135
+          },
+          "description": "Stale record detected for 0x7560049E078230EEA64EC13CC41c5C5E8DeA8BA6 with age 3136.9 hours",
+          "timestamp": "2026-12-22T09:07:41.886Z",
+          "severity": "low"
+        },
+        {
+          "id": "stale-6hQBTQiqwh8J1goGw2eQdLauEoPfkbJa6XzsELymevGG-1797930461886",
+          "agent": "watcher",
+          "checkName": "stale_timestamps",
+          "rawValues": {
+            "id": "6hQBTQiqwh8J1goGw2eQdLauEoPfkbJa6XzsELymevGG",
+            "timestamp": 1792446135000,
+            "ageHours": 1523.424135
+          },
+          "description": "Stale record detected for 6hQBTQiqwh8J1goGw2eQdLauEoPfkbJa6XzsELymevGG with age 1523.4 hours",
+          "timestamp": "2026-12-22T09:07:41.886Z",
+          "severity": "low"
+        },
+        {
+          "id": "stale-4K8B5gkRgpn98pj7UcdKNnzHt3C8bhhfgUQBvUtPKix4-1797930461886",
+          "agent": "watcher",
+          "checkName": "stale_timestamps",
+          "rawValues": {
+            "id": "4K8B5gkRgpn98pj7UcdKNnzHt3C8bhhfgUQBvUtPKix4",
+            "timestamp": 1792908650000,
+            "ageHours": 1394.9477461111112
+          },
+          "description": "Stale record detected for 4K8B5gkRgpn98pj7UcdKNnzHt3C8bhhfgUQBvUtPKix4 with age 1394.9 hours",
+          "timestamp": "2026-12-22T09:07:41.886Z",
+          "severity": "low"
+        },
+        {
+          "id": "stale-0xd6332d551aBEf41572B03D5BB62ca3A4F9D51869-1797930461886",
+          "agent": "watcher",
+          "checkName": "stale_timestamps",
+          "rawValues": {
+            "id": "0xd6332d551aBEf41572B03D5BB62ca3A4F9D51869",
+            "timestamp": 1678273001000,
+            "ageHours": 33238.18357944444
+          },
+          "description": "Stale record detected for 0xd6332d551aBEf41572B03D5BB62ca3A4F9D51869 with age 33238.2 hours",
+          "timestamp": "2026-12-22T09:07:41.886Z",
+          "severity": "low"
+        },
+        {
+          "id": "stale-0x7e20f0ebB8A056C77423EbB4BCDeB46BBaEAD111-1797930461886",
+          "agent": "watcher",
+          "checkName": "stale_timestamps",
+          "rawValues": {
+            "id": "0x7e20f0ebB8A056C77423EbB4BCDeB46BBaEAD111",
+            "timestamp": 1672128058000,
+            "ageHours": 34945.112190555556
+          },
+          "description": "Stale record detected for 0x7e20f0ebB8A056C77423EbB4BCDeB46BBaEAD111 with age 34945.1 hours",
+          "timestamp": "2026-12-22T09:07:41.886Z",
+          "severity": "low"
+        },
+        {
+          "id": "stale-0xB593E0A2e93864fF5F75689dADE29f5F6DEc64EF-1797930461886",
+          "agent": "watcher",
+          "checkName": "stale_timestamps",
+          "rawValues": {
+            "id": "0xB593E0A2e93864fF5F75689dADE29f5F6DEc64EF",
+            "timestamp": 1677687313000,
+            "ageHours": 33400.87469055555
+          },
+          "description": "Stale record detected for 0xB593E0A2e93864fF5F75689dADE29f5F6DEc64EF with age 33400.9 hours",
+          "timestamp": "2026-12-22T09:07:41.886Z",
+          "severity": "low"
+        }
+      ]
     }
   ],
   "auditorHistory": [
@@ -46,10 +1094,22 @@
       "fixProposals": [
         "Auditor cycle auditor-1797930156734: Repository quality gate checked. No automated modifications performed."
       ]
+    },
+    {
+      "cycleId": "auditor-1797930461886",
+      "timestamp": "2026-12-22T09:07:45.843Z",
+      "sonarQubeData": {
+        "status": "mocked",
+        "message": "API unreachable or token not set, checked local repo health."
+      },
+      "findings": [],
+      "fixProposals": [
+        "Auditor cycle auditor-1797930461886: Repository quality gate checked. No automated modifications performed."
+      ]
     }
   ],
-  "lastWatcherCycleId": "watcher-1797930156659",
-  "lastWatcherTimestamp": "2026-12-22T09:02:36.734Z",
-  "lastAuditorCycleId": "auditor-1797930156734",
-  "lastAuditorTimestamp": "2026-12-22T09:02:36.739Z"
+  "lastWatcherCycleId": "watcher-test-1",
+  "lastWatcherTimestamp": "2026-12-22T09:07:41.886Z",
+  "lastAuditorCycleId": "auditor-1797930461886",
+  "lastAuditorTimestamp": "2026-12-22T09:07:45.843Z"
 }

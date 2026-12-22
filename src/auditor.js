@@ -6,7 +6,7 @@ export async function executeAuditorCycle(cycleId) {
   logMessage('INFO', `Starting Auditor cycle ${cycleId}`);
 
   const sonarHost = process.env.SONARQUBE_HOST || 'https://sonarcloud.io';
-  const projectKey = process.env.SONARQUBE_PROJECT_KEY || 'future-agi_omega';
+  const projectKey = process.env.SONARQUBE_PROJECT_KEY || 'crypycrypt';
   const token = process.env.SONARQUBE_TOKEN || '';
 
   let sonarData = null;
