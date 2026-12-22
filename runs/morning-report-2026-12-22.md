@@ -1,10 +1,10 @@
 # Night Auditor Morning Report — 2026-12-22
 
 ## Overview
-- **Completed Watcher Cycles:** 5
-- **Completed Auditor Cycles:** 3
-- **Total Watcher Findings:** 78
-- **Total Auditor Findings:** 0
+- **Completed Watcher Cycles:** 41
+- **Completed Auditor Cycles:** 15
+- **Total Watcher Findings:** 180
+- **Total Auditor Findings:** 1
 
 ## Watcher Summary (Data Integrity)
 - [LOW] **stale_timestamps**: Stale record detected for 2MtenxrPHEaaDxhnKSzrTmfbHewvEFz76vnFPrjS55WM with age 2322.9 hours (At: 2026-12-22T09:07:27.914Z)
@@ -85,15 +85,130 @@
 - [LOW] **stale_timestamps**: Stale record detected for 0xd6332d551aBEf41572B03D5BB62ca3A4F9D51869 with age 33238.2 hours (At: 2026-12-22T09:07:41.886Z)
 - [LOW] **stale_timestamps**: Stale record detected for 0x7e20f0ebB8A056C77423EbB4BCDeB46BBaEAD111 with age 34945.1 hours (At: 2026-12-22T09:07:41.886Z)
 - [LOW] **stale_timestamps**: Stale record detected for 0xB593E0A2e93864fF5F75689dADE29f5F6DEc64EF with age 33400.9 hours (At: 2026-12-22T09:07:41.886Z)
+- [LOW] **stale_timestamps**: Stale record detected for 2MtenxrPHEaaDxhnKSzrTmfbHewvEFz76vnFPrjS55WM with age 2329.2 hours (At: 2026-12-22T15:26:10.261Z)
+- [LOW] **stale_timestamps**: Stale record detected for B4r43w87hnKykZNoe8iMctPt7qMfcX9MJeoH7M1Awuu with age 4330.9 hours (At: 2026-12-22T15:26:10.261Z)
+- [LOW] **stale_timestamps**: Stale record detected for 7j8ah2heKywr4ageTLvHoiKUXkbHaNecBQVXW7iASmWc with age 6483.2 hours (At: 2026-12-22T15:26:10.261Z)
+- [LOW] **stale_timestamps**: Stale record detected for 61qDwFAznTA6UmWto8B3fXX8GwbLND1ZAc7tjqmL56nC with age 2998.5 hours (At: 2026-12-22T15:26:10.261Z)
+- [LOW] **stale_timestamps**: Stale record detected for J3JCfLjp7F4pc9QgqZUJdLsx6Cq4vgfqRQfRiNAfxKk2 with age 2736.5 hours (At: 2026-12-22T15:26:10.261Z)
+- [LOW] **stale_timestamps**: Stale record detected for BXK44bJqmpdB8BzpjQwe3pjDEmtPMpM3MXEF5qgijVhY with age 2578.5 hours (At: 2026-12-22T15:26:10.261Z)
+- [LOW] **stale_timestamps**: Stale record detected for C1AXd2voU7dMNxqs7f7gyfmnvr8A5mLSmL8w3YBfJjBM with age 2615.6 hours (At: 2026-12-22T15:26:10.261Z)
+- [LOW] **stale_timestamps**: Stale record detected for Bw972LKqYYgGJWoE1cnmLq4DurUFPvM2gCgZjJ97tqep with age 8041.4 hours (At: 2026-12-22T15:26:10.261Z)
+- [LOW] **stale_timestamps**: Stale record detected for 6ZEQfyMpy386MNu8bsfNqeHzCCGi6U7XpLajcZqMMiz1 with age 3466.5 hours (At: 2026-12-22T15:26:10.261Z)
+- [LOW] **stale_timestamps**: Stale record detected for 12XHd4j4g8ZgeAGhYNQNZxihjGF349mhfk1sQ3pSL7i1 with age 3480.1 hours (At: 2026-12-22T15:26:10.261Z)
+- [LOW] **stale_timestamps**: Stale record detected for 73uF2LhJN4qmYGubsGp2jZ1gXmGR461Mm56qcVqFQKZq with age 3443.1 hours (At: 2026-12-22T15:26:10.261Z)
+- [LOW] **stale_timestamps**: Stale record detected for G4oKGLV3jpTedszRJ9AZ9xwfsgBkLf4Kz9HR9JTatdU9 with age 4092.5 hours (At: 2026-12-22T15:26:10.261Z)
+- [LOW] **stale_timestamps**: Stale record detected for TWNjMgKWAJtdGx5tR1fJNyK76zo1KXcruU with age 43588.8 hours (At: 2026-12-22T15:26:10.261Z)
+- [LOW] **stale_timestamps**: Stale record detected for 44dvXcfEi8jD3457R1RsAyyWxFMkL1BuTnLZ4FnTFJeM with age 1203.6 hours (At: 2026-12-22T15:26:10.261Z)
+- [LOW] **stale_timestamps**: Stale record detected for A3Qj2pTqCXzzPQnhSF72GTutrueTQtjXXtfx3UZX4vdH with age 1340.1 hours (At: 2026-12-22T15:26:10.261Z)
+- [LOW] **stale_timestamps**: Stale record detected for TP9JNjdEh533AzVowuLMiZGjoNuSHrxaBV with age 43596.2 hours (At: 2026-12-22T15:26:10.261Z)
+- [LOW] **stale_timestamps**: Stale record detected for TQSWbP5ztEBD6nJ1y56mzes9qho86qQHL8 with age 11377.3 hours (At: 2026-12-22T15:26:10.261Z)
+- [LOW] **stale_timestamps**: Stale record detected for TUwjx2hQeSq5wyVAG4uUoKkyfXdQWg9NBd with age 37775.7 hours (At: 2026-12-22T15:26:10.261Z)
+- [LOW] **stale_timestamps**: Stale record detected for 0x5518a48ac89b8f3943ce9c5fe8838524a4e0225f4609c280afd28b9597d43cbb with age 1483.5 hours (At: 2026-12-22T15:26:10.261Z)
+- [LOW] **stale_timestamps**: Stale record detected for FNpwwBZGJLHtxC1VFCsuK9yL51jhFd75XeCWMmprkFZ6 with age 1381.0 hours (At: 2026-12-22T15:26:10.261Z)
+- [LOW] **stale_timestamps**: Stale record detected for 0x7560049E078230EEA64EC13CC41c5C5E8DeA8BA6 with age 3143.2 hours (At: 2026-12-22T15:26:10.261Z)
+- [LOW] **stale_timestamps**: Stale record detected for 6hQBTQiqwh8J1goGw2eQdLauEoPfkbJa6XzsELymevGG with age 1529.7 hours (At: 2026-12-22T15:26:10.261Z)
+- [LOW] **stale_timestamps**: Stale record detected for 4K8B5gkRgpn98pj7UcdKNnzHt3C8bhhfgUQBvUtPKix4 with age 1401.3 hours (At: 2026-12-22T15:26:10.261Z)
+- [LOW] **stale_timestamps**: Stale record detected for 0xd6332d551aBEf41572B03D5BB62ca3A4F9D51869 with age 33244.5 hours (At: 2026-12-22T15:26:10.261Z)
+- [LOW] **stale_timestamps**: Stale record detected for 0x7e20f0ebB8A056C77423EbB4BCDeB46BBaEAD111 with age 34951.4 hours (At: 2026-12-22T15:26:10.261Z)
+- [LOW] **stale_timestamps**: Stale record detected for 2MtenxrPHEaaDxhnKSzrTmfbHewvEFz76vnFPrjS55WM with age 2329.4 hours (At: 2026-12-22T15:41:13.496Z)
+- [LOW] **stale_timestamps**: Stale record detected for B4r43w87hnKykZNoe8iMctPt7qMfcX9MJeoH7M1Awuu with age 4331.1 hours (At: 2026-12-22T15:41:13.496Z)
+- [LOW] **stale_timestamps**: Stale record detected for 7j8ah2heKywr4ageTLvHoiKUXkbHaNecBQVXW7iASmWc with age 6483.4 hours (At: 2026-12-22T15:41:13.496Z)
+- [LOW] **stale_timestamps**: Stale record detected for BXK44bJqmpdB8BzpjQwe3pjDEmtPMpM3MXEF5qgijVhY with age 2578.8 hours (At: 2026-12-22T15:41:13.496Z)
+- [LOW] **stale_timestamps**: Stale record detected for 61qDwFAznTA6UmWto8B3fXX8GwbLND1ZAc7tjqmL56nC with age 2998.7 hours (At: 2026-12-22T15:41:13.496Z)
+- [LOW] **stale_timestamps**: Stale record detected for C1AXd2voU7dMNxqs7f7gyfmnvr8A5mLSmL8w3YBfJjBM with age 2615.8 hours (At: 2026-12-22T15:41:13.496Z)
+- [LOW] **stale_timestamps**: Stale record detected for J3JCfLjp7F4pc9QgqZUJdLsx6Cq4vgfqRQfRiNAfxKk2 with age 2736.7 hours (At: 2026-12-22T15:41:13.496Z)
+- [LOW] **stale_timestamps**: Stale record detected for 6ZEQfyMpy386MNu8bsfNqeHzCCGi6U7XpLajcZqMMiz1 with age 3466.7 hours (At: 2026-12-22T15:41:13.496Z)
+- [LOW] **stale_timestamps**: Stale record detected for 12XHd4j4g8ZgeAGhYNQNZxihjGF349mhfk1sQ3pSL7i1 with age 3480.3 hours (At: 2026-12-22T15:41:13.496Z)
+- [LOW] **stale_timestamps**: Stale record detected for Bw972LKqYYgGJWoE1cnmLq4DurUFPvM2gCgZjJ97tqep with age 8041.7 hours (At: 2026-12-22T15:41:13.496Z)
+- [LOW] **stale_timestamps**: Stale record detected for 73uF2LhJN4qmYGubsGp2jZ1gXmGR461Mm56qcVqFQKZq with age 3443.3 hours (At: 2026-12-22T15:41:13.496Z)
+- [LOW] **stale_timestamps**: Stale record detected for G4oKGLV3jpTedszRJ9AZ9xwfsgBkLf4Kz9HR9JTatdU9 with age 4092.8 hours (At: 2026-12-22T15:41:13.496Z)
+- [LOW] **stale_timestamps**: Stale record detected for TWNjMgKWAJtdGx5tR1fJNyK76zo1KXcruU with age 43589.0 hours (At: 2026-12-22T15:41:13.496Z)
+- [LOW] **stale_timestamps**: Stale record detected for 44dvXcfEi8jD3457R1RsAyyWxFMkL1BuTnLZ4FnTFJeM with age 1203.8 hours (At: 2026-12-22T15:41:13.496Z)
+- [LOW] **stale_timestamps**: Stale record detected for A3Qj2pTqCXzzPQnhSF72GTutrueTQtjXXtfx3UZX4vdH with age 1340.3 hours (At: 2026-12-22T15:41:13.496Z)
+- [LOW] **stale_timestamps**: Stale record detected for TP9JNjdEh533AzVowuLMiZGjoNuSHrxaBV with age 43596.5 hours (At: 2026-12-22T15:41:13.496Z)
+- [LOW] **stale_timestamps**: Stale record detected for TQSWbP5ztEBD6nJ1y56mzes9qho86qQHL8 with age 11377.6 hours (At: 2026-12-22T15:41:13.496Z)
+- [LOW] **stale_timestamps**: Stale record detected for TUwjx2hQeSq5wyVAG4uUoKkyfXdQWg9NBd with age 37776.0 hours (At: 2026-12-22T15:41:13.496Z)
+- [LOW] **stale_timestamps**: Stale record detected for 0x5518a48ac89b8f3943ce9c5fe8838524a4e0225f4609c280afd28b9597d43cbb with age 1483.7 hours (At: 2026-12-22T15:41:13.496Z)
+- [LOW] **stale_timestamps**: Stale record detected for FNpwwBZGJLHtxC1VFCsuK9yL51jhFd75XeCWMmprkFZ6 with age 1381.3 hours (At: 2026-12-22T15:41:13.496Z)
+- [LOW] **stale_timestamps**: Stale record detected for 0x7560049E078230EEA64EC13CC41c5C5E8DeA8BA6 with age 3143.5 hours (At: 2026-12-22T15:41:13.496Z)
+- [LOW] **stale_timestamps**: Stale record detected for 6hQBTQiqwh8J1goGw2eQdLauEoPfkbJa6XzsELymevGG with age 1530.0 hours (At: 2026-12-22T15:41:13.496Z)
+- [LOW] **stale_timestamps**: Stale record detected for 4K8B5gkRgpn98pj7UcdKNnzHt3C8bhhfgUQBvUtPKix4 with age 1401.5 hours (At: 2026-12-22T15:41:13.496Z)
+- [LOW] **stale_timestamps**: Stale record detected for 0xACD31d1421c4E1f2d69B6845736979C18508e919 with age 39382.2 hours (At: 2026-12-22T15:41:13.496Z)
+- [LOW] **stale_timestamps**: Stale record detected for 0xd6332d551aBEf41572B03D5BB62ca3A4F9D51869 with age 33244.7 hours (At: 2026-12-22T15:41:13.496Z)
+- [LOW] **stale_timestamps**: Stale record detected for 0x7e20f0ebB8A056C77423EbB4BCDeB46BBaEAD111 with age 34951.7 hours (At: 2026-12-22T15:41:13.496Z)
+- [LOW] **stale_timestamps**: Stale record detected for 2MtenxrPHEaaDxhnKSzrTmfbHewvEFz76vnFPrjS55WM with age 2329.7 hours (At: 2026-12-22T15:56:13.463Z)
+- [LOW] **stale_timestamps**: Stale record detected for B4r43w87hnKykZNoe8iMctPt7qMfcX9MJeoH7M1Awuu with age 4331.4 hours (At: 2026-12-22T15:56:13.463Z)
+- [LOW] **stale_timestamps**: Stale record detected for 7j8ah2heKywr4ageTLvHoiKUXkbHaNecBQVXW7iASmWc with age 6483.7 hours (At: 2026-12-22T15:56:13.463Z)
+- [LOW] **stale_timestamps**: Stale record detected for C1AXd2voU7dMNxqs7f7gyfmnvr8A5mLSmL8w3YBfJjBM with age 2616.1 hours (At: 2026-12-22T15:56:13.463Z)
+- [LOW] **stale_timestamps**: Stale record detected for BXK44bJqmpdB8BzpjQwe3pjDEmtPMpM3MXEF5qgijVhY with age 2579.0 hours (At: 2026-12-22T15:56:13.463Z)
+- [LOW] **stale_timestamps**: Stale record detected for J3JCfLjp7F4pc9QgqZUJdLsx6Cq4vgfqRQfRiNAfxKk2 with age 2737.0 hours (At: 2026-12-22T15:56:13.463Z)
+- [LOW] **stale_timestamps**: Stale record detected for 61qDwFAznTA6UmWto8B3fXX8GwbLND1ZAc7tjqmL56nC with age 2999.0 hours (At: 2026-12-22T15:56:13.463Z)
+- [LOW] **stale_timestamps**: Stale record detected for 12XHd4j4g8ZgeAGhYNQNZxihjGF349mhfk1sQ3pSL7i1 with age 3480.6 hours (At: 2026-12-22T15:56:13.463Z)
+- [LOW] **stale_timestamps**: Stale record detected for 6ZEQfyMpy386MNu8bsfNqeHzCCGi6U7XpLajcZqMMiz1 with age 3467.0 hours (At: 2026-12-22T15:56:13.463Z)
+- [LOW] **stale_timestamps**: Stale record detected for 73uF2LhJN4qmYGubsGp2jZ1gXmGR461Mm56qcVqFQKZq with age 3443.6 hours (At: 2026-12-22T15:56:13.463Z)
+- [LOW] **stale_timestamps**: Stale record detected for Bw972LKqYYgGJWoE1cnmLq4DurUFPvM2gCgZjJ97tqep with age 8041.9 hours (At: 2026-12-22T15:56:13.463Z)
+- [LOW] **stale_timestamps**: Stale record detected for G4oKGLV3jpTedszRJ9AZ9xwfsgBkLf4Kz9HR9JTatdU9 with age 4093.0 hours (At: 2026-12-22T15:56:13.463Z)
+- [LOW] **stale_timestamps**: Stale record detected for TWNjMgKWAJtdGx5tR1fJNyK76zo1KXcruU with age 43589.3 hours (At: 2026-12-22T15:56:13.463Z)
+- [LOW] **stale_timestamps**: Stale record detected for 44dvXcfEi8jD3457R1RsAyyWxFMkL1BuTnLZ4FnTFJeM with age 1204.1 hours (At: 2026-12-22T15:56:13.463Z)
+- [LOW] **stale_timestamps**: Stale record detected for A3Qj2pTqCXzzPQnhSF72GTutrueTQtjXXtfx3UZX4vdH with age 1340.6 hours (At: 2026-12-22T15:56:13.463Z)
+- [LOW] **stale_timestamps**: Stale record detected for TP9JNjdEh533AzVowuLMiZGjoNuSHrxaBV with age 43596.7 hours (At: 2026-12-22T15:56:13.463Z)
+- [LOW] **stale_timestamps**: Stale record detected for TQSWbP5ztEBD6nJ1y56mzes9qho86qQHL8 with age 11377.8 hours (At: 2026-12-22T15:56:13.463Z)
+- [LOW] **stale_timestamps**: Stale record detected for TUwjx2hQeSq5wyVAG4uUoKkyfXdQWg9NBd with age 37776.2 hours (At: 2026-12-22T15:56:13.463Z)
+- [LOW] **stale_timestamps**: Stale record detected for FNpwwBZGJLHtxC1VFCsuK9yL51jhFd75XeCWMmprkFZ6 with age 1381.5 hours (At: 2026-12-22T15:56:13.463Z)
+- [LOW] **stale_timestamps**: Stale record detected for 0x7560049E078230EEA64EC13CC41c5C5E8DeA8BA6 with age 3143.7 hours (At: 2026-12-22T15:56:13.463Z)
+- [LOW] **stale_timestamps**: Stale record detected for 6hQBTQiqwh8J1goGw2eQdLauEoPfkbJa6XzsELymevGG with age 1530.2 hours (At: 2026-12-22T15:56:13.463Z)
+- [LOW] **stale_timestamps**: Stale record detected for 4K8B5gkRgpn98pj7UcdKNnzHt3C8bhhfgUQBvUtPKix4 with age 1401.8 hours (At: 2026-12-22T15:56:13.463Z)
+- [LOW] **stale_timestamps**: Stale record detected for 0xACD31d1421c4E1f2d69B6845736979C18508e919 with age 39382.4 hours (At: 2026-12-22T15:56:13.463Z)
+- [LOW] **stale_timestamps**: Stale record detected for 0xd6332d551aBEf41572B03D5BB62ca3A4F9D51869 with age 33245.0 hours (At: 2026-12-22T15:56:13.463Z)
+- [LOW] **stale_timestamps**: Stale record detected for 0x7e20f0ebB8A056C77423EbB4BCDeB46BBaEAD111 with age 34951.9 hours (At: 2026-12-22T15:56:13.463Z)
+- [LOW] **stale_timestamps**: Stale record detected for 2MtenxrPHEaaDxhnKSzrTmfbHewvEFz76vnFPrjS55WM with age 2336.9 hours (At: 2026-12-22T23:07:35.066Z)
+- [LOW] **stale_timestamps**: Stale record detected for 7j8ah2heKywr4ageTLvHoiKUXkbHaNecBQVXW7iASmWc with age 6490.9 hours (At: 2026-12-22T23:07:35.066Z)
+- [LOW] **stale_timestamps**: Stale record detected for B4r43w87hnKykZNoe8iMctPt7qMfcX9MJeoH7M1Awuu with age 4338.6 hours (At: 2026-12-22T23:07:35.066Z)
+- [LOW] **stale_timestamps**: Stale record detected for 61qDwFAznTA6UmWto8B3fXX8GwbLND1ZAc7tjqmL56nC with age 3006.2 hours (At: 2026-12-22T23:07:35.066Z)
+- [LOW] **stale_timestamps**: Stale record detected for J3JCfLjp7F4pc9QgqZUJdLsx6Cq4vgfqRQfRiNAfxKk2 with age 2744.2 hours (At: 2026-12-22T23:07:35.066Z)
+- [LOW] **stale_timestamps**: Stale record detected for C1AXd2voU7dMNxqs7f7gyfmnvr8A5mLSmL8w3YBfJjBM with age 2623.3 hours (At: 2026-12-22T23:07:35.066Z)
+- [LOW] **stale_timestamps**: Stale record detected for BXK44bJqmpdB8BzpjQwe3pjDEmtPMpM3MXEF5qgijVhY with age 2586.2 hours (At: 2026-12-22T23:07:35.066Z)
+- [LOW] **stale_timestamps**: Stale record detected for Bw972LKqYYgGJWoE1cnmLq4DurUFPvM2gCgZjJ97tqep with age 8049.1 hours (At: 2026-12-22T23:07:35.066Z)
+- [LOW] **stale_timestamps**: Stale record detected for G4oKGLV3jpTedszRJ9AZ9xwfsgBkLf4Kz9HR9JTatdU9 with age 4100.2 hours (At: 2026-12-22T23:07:35.066Z)
+- [LOW] **stale_timestamps**: Stale record detected for 12XHd4j4g8ZgeAGhYNQNZxihjGF349mhfk1sQ3pSL7i1 with age 3487.8 hours (At: 2026-12-22T23:07:35.066Z)
+- [LOW] **stale_timestamps**: Stale record detected for 73uF2LhJN4qmYGubsGp2jZ1gXmGR461Mm56qcVqFQKZq with age 3450.8 hours (At: 2026-12-22T23:07:35.066Z)
+- [LOW] **stale_timestamps**: Stale record detected for 6ZEQfyMpy386MNu8bsfNqeHzCCGi6U7XpLajcZqMMiz1 with age 3474.2 hours (At: 2026-12-22T23:07:35.066Z)
+- [LOW] **stale_timestamps**: Stale record detected for TWNjMgKWAJtdGx5tR1fJNyK76zo1KXcruU with age 43596.5 hours (At: 2026-12-22T23:07:35.066Z)
+- [LOW] **stale_timestamps**: Stale record detected for 44dvXcfEi8jD3457R1RsAyyWxFMkL1BuTnLZ4FnTFJeM with age 1211.3 hours (At: 2026-12-22T23:07:35.066Z)
+- [LOW] **stale_timestamps**: Stale record detected for A3Qj2pTqCXzzPQnhSF72GTutrueTQtjXXtfx3UZX4vdH with age 1347.8 hours (At: 2026-12-22T23:07:35.066Z)
+- [LOW] **stale_timestamps**: Stale record detected for 0x4bE346Cc45646BAfc94B7d1bC9262Ee0E9AcB932 with age 29655.1 hours (At: 2026-12-22T23:07:35.066Z)
+- [LOW] **stale_timestamps**: Stale record detected for TP9JNjdEh533AzVowuLMiZGjoNuSHrxaBV with age 43603.9 hours (At: 2026-12-22T23:07:35.067Z)
+- [LOW] **stale_timestamps**: Stale record detected for TQSWbP5ztEBD6nJ1y56mzes9qho86qQHL8 with age 11385.0 hours (At: 2026-12-22T23:07:35.067Z)
+- [LOW] **stale_timestamps**: Stale record detected for TUwjx2hQeSq5wyVAG4uUoKkyfXdQWg9NBd with age 37783.4 hours (At: 2026-12-22T23:07:35.067Z)
+- [LOW] **stale_timestamps**: Stale record detected for E68253JAUNPdzozLEN14FegdjRj2WuGiAgU4GtED9Ahb with age 2475.3 hours (At: 2026-12-22T23:07:35.067Z)
+- [LOW] **stale_timestamps**: Stale record detected for FNpwwBZGJLHtxC1VFCsuK9yL51jhFd75XeCWMmprkFZ6 with age 1388.7 hours (At: 2026-12-22T23:07:35.067Z)
+- [LOW] **stale_timestamps**: Stale record detected for 0x7560049E078230EEA64EC13CC41c5C5E8DeA8BA6 with age 3150.9 hours (At: 2026-12-22T23:07:35.067Z)
+- [LOW] **stale_timestamps**: Stale record detected for 0xf3bD02f5665E8Ab53a2C20AD7c35eBc6A61C96F4 with age 15710.2 hours (At: 2026-12-22T23:07:35.067Z)
+- [HIGH] **vanished_liquidity**: Vanished liquidity ($0) detected for 0xf3bD02f5665E8Ab53a2C20AD7c35eBc6A61C96F4 (At: 2026-12-22T23:07:35.067Z)
+- [LOW] **stale_timestamps**: Stale record detected for 6hQBTQiqwh8J1goGw2eQdLauEoPfkbJa6XzsELymevGG with age 1537.4 hours (At: 2026-12-22T23:07:35.067Z)
+- [LOW] **stale_timestamps**: Stale record detected for 4K8B5gkRgpn98pj7UcdKNnzHt3C8bhhfgUQBvUtPKix4 with age 1408.9 hours (At: 2026-12-22T23:07:35.067Z)
 
 ## Auditor Summary (Repo Health & SonarQube)
-All SonarQube quality checks and repository health metrics passed.
+- [HIGH] **quality_gate_status**: SonarQube Quality Gate status is non-OK: ERROR (At: 2026-12-22T23:07:35.368Z)
 
 ## Safe Fix Proposals for Human Review
 *(Note: Auditor never merges, pushes, or edits code autonomously.)*
 1. Auditor cycle auditor-1797920984317: Repository quality gate checked. No automated modifications performed.
 2. Auditor cycle auditor-1797930156734: Repository quality gate checked. No automated modifications performed.
 3. Auditor cycle auditor-1797930461886: Repository quality gate checked. No automated modifications performed.
+4. Auditor cycle auditor-1797952872646: Repository quality gate checked. No automated modifications performed.
+5. Auditor cycle auditor-1797953170263: Repository quality gate checked. No automated modifications performed.
+6. Auditor cycle auditor-1797953774993: Repository quality gate checked. No automated modifications performed.
+7. Auditor cycle auditor-1797955574981: Repository quality gate checked. No automated modifications performed.
+8. Auditor cycle auditor-1797959174964: Repository quality gate checked. No automated modifications performed.
+9. Auditor cycle auditor-1797962774986: Repository quality gate checked. No automated modifications performed.
+10. Auditor cycle auditor-1797966374940: Repository quality gate checked. No automated modifications performed.
+11. Auditor cycle auditor-1797969975014: Repository quality gate checked. No automated modifications performed.
+12. Auditor cycle auditor-1797973575031: Repository quality gate checked. No automated modifications performed.
+13. Auditor cycle auditor-1797977175088: Repository quality gate checked. No automated modifications performed.
+14. Auditor cycle auditor-1797980775132: Repository quality gate checked. No automated modifications performed.
+15. Review SonarQube quality gate failures for project crypycrypt_night-auditor.
+16. Auditor cycle auditor-1797980855068: Repository quality gate checked. No automated modifications performed.
 
 ---
 *Generated by Night Auditor Agent Team (Powered by Omega & Tirion)*

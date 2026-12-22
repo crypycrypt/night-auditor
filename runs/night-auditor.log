@@ -32,3 +32,151 @@
 [2026-12-22T09:07:45.843Z] [INFO] Auditor cycle auditor-1797930461886 completed with 0 findings and 1 proposals. 
 [2026-12-22T09:07:45.845Z] [INFO] Morning report generated at runs/morning-report-2026-12-22.md 
 [2026-12-22T09:07:45.848Z] [INFO] Once mode complete. Exiting. 
+[2026-12-22T15:21:12.604Z] [INFO] Night Auditor starting up. Mode: daemon/scheduled 
+[2026-12-22T15:21:12.607Z] [INFO] Starting Watcher cycle watcher-1797952872607 
+[2026-12-22T15:21:12.644Z] [ERROR] Network error fetching DexScreener API: fetch failed 
+[2026-12-22T15:21:12.644Z] [INFO] Watcher cycle watcher-1797952872607 completed with 0 findings. 
+[2026-12-22T15:21:12.646Z] [INFO] Starting Auditor cycle auditor-1797952872646 
+[2026-12-22T15:21:12.648Z] [ERROR] Network error fetching SonarQube results: fetch failed 
+[2026-12-22T15:21:12.648Z] [INFO] Auditor cycle auditor-1797952872646 completed with 0 findings and 1 proposals. 
+[2026-12-22T15:21:12.649Z] [INFO] Morning report generated at runs/morning-report-2026-12-22.md 
+[2026-12-22T15:21:12.649Z] [INFO] Running in scheduled mode. Next cycle in 900 seconds. 
+[2026-12-22T15:26:10.107Z] [INFO] Night Auditor starting up. Mode: daemon/scheduled 
+[2026-12-22T15:26:10.113Z] [INFO] Starting Watcher cycle watcher-1797953170112 
+[2026-12-22T15:26:10.261Z] [INFO] Watcher cycle watcher-1797953170112 completed with 25 findings. 
+[2026-12-22T15:26:10.263Z] [INFO] Starting Auditor cycle auditor-1797953170263 
+[2026-12-22T15:26:10.996Z] [WARN] SonarQube API returned status 404. Using fallback health check. 
+[2026-12-22T15:26:10.996Z] [INFO] Auditor cycle auditor-1797953170263 completed with 0 findings and 1 proposals. 
+[2026-12-22T15:26:11.000Z] [INFO] Morning report generated at runs/morning-report-2026-12-22.md 
+[2026-12-22T15:26:11.000Z] [INFO] Running in scheduled mode. Next cycle in 900 seconds. 
+[2026-12-22T15:36:14.970Z] [INFO] Starting Watcher cycle watcher-1797953774970 
+[2026-12-22T15:36:14.991Z] [ERROR] Network error fetching DexScreener API: fetch failed 
+[2026-12-22T15:36:14.992Z] [INFO] Watcher cycle watcher-1797953774970 completed with 0 findings. 
+[2026-12-22T15:36:14.993Z] [INFO] Starting Auditor cycle auditor-1797953774993 
+[2026-12-22T15:36:14.996Z] [ERROR] Network error fetching SonarQube results: fetch failed 
+[2026-12-22T15:36:14.996Z] [INFO] Auditor cycle auditor-1797953774993 completed with 0 findings and 1 proposals. 
+[2026-12-22T15:41:13.314Z] [INFO] Starting Watcher cycle watcher-1797954073314 
+[2026-12-22T15:41:13.496Z] [INFO] Watcher cycle watcher-1797954073314 completed with 26 findings. 
+[2026-12-22T15:51:14.957Z] [INFO] Starting Watcher cycle watcher-1797954674957 
+[2026-12-22T15:51:14.972Z] [ERROR] Network error fetching DexScreener API: fetch failed 
+[2026-12-22T15:51:14.974Z] [INFO] Watcher cycle watcher-1797954674957 completed with 0 findings. 
+[2026-12-22T15:56:13.310Z] [INFO] Starting Watcher cycle watcher-1797954973310 
+[2026-12-22T15:56:13.463Z] [INFO] Watcher cycle watcher-1797954973310 completed with 25 findings. 
+[2026-12-22T16:06:14.962Z] [INFO] Starting Watcher cycle watcher-1797955574962 
+[2026-12-22T16:06:14.976Z] [ERROR] Network error fetching DexScreener API: fetch failed 
+[2026-12-22T16:06:14.977Z] [INFO] Watcher cycle watcher-1797955574962 completed with 0 findings. 
+[2026-12-22T16:06:14.981Z] [INFO] Starting Auditor cycle auditor-1797955574981 
+[2026-12-22T16:06:14.983Z] [ERROR] Network error fetching SonarQube results: fetch failed 
+[2026-12-22T16:06:14.983Z] [INFO] Auditor cycle auditor-1797955574981 completed with 0 findings and 1 proposals. 
+[2026-12-22T16:21:14.993Z] [INFO] Starting Watcher cycle watcher-1797956474991 
+[2026-12-22T16:21:15.016Z] [ERROR] Network error fetching DexScreener API: fetch failed 
+[2026-12-22T16:21:15.017Z] [INFO] Watcher cycle watcher-1797956474991 completed with 0 findings. 
+[2026-12-22T16:36:14.975Z] [INFO] Starting Watcher cycle watcher-1797957374975 
+[2026-12-22T16:36:14.999Z] [ERROR] Network error fetching DexScreener API: fetch failed 
+[2026-12-22T16:36:14.999Z] [INFO] Watcher cycle watcher-1797957374975 completed with 0 findings. 
+[2026-12-22T16:51:14.851Z] [INFO] Starting Watcher cycle watcher-1797958274851 
+[2026-12-22T16:51:14.879Z] [ERROR] Network error fetching DexScreener API: fetch failed 
+[2026-12-22T16:51:14.880Z] [INFO] Watcher cycle watcher-1797958274851 completed with 0 findings. 
+[2026-12-22T17:06:14.935Z] [INFO] Starting Watcher cycle watcher-1797959174934 
+[2026-12-22T17:06:14.960Z] [ERROR] Network error fetching DexScreener API: fetch failed 
+[2026-12-22T17:06:14.960Z] [INFO] Watcher cycle watcher-1797959174934 completed with 0 findings. 
+[2026-12-22T17:06:14.964Z] [INFO] Starting Auditor cycle auditor-1797959174964 
+[2026-12-22T17:06:14.970Z] [ERROR] Network error fetching SonarQube results: fetch failed 
+[2026-12-22T17:06:14.970Z] [INFO] Auditor cycle auditor-1797959174964 completed with 0 findings and 1 proposals. 
+[2026-12-22T17:21:14.956Z] [INFO] Starting Watcher cycle watcher-1797960074956 
+[2026-12-22T17:21:14.970Z] [ERROR] Network error fetching DexScreener API: fetch failed 
+[2026-12-22T17:21:14.973Z] [INFO] Watcher cycle watcher-1797960074956 completed with 0 findings. 
+[2026-12-22T17:36:14.982Z] [INFO] Starting Watcher cycle watcher-1797960974982 
+[2026-12-22T17:36:14.995Z] [ERROR] Network error fetching DexScreener API: fetch failed 
+[2026-12-22T17:36:14.997Z] [INFO] Watcher cycle watcher-1797960974982 completed with 0 findings. 
+[2026-12-22T17:51:15.002Z] [INFO] Starting Watcher cycle watcher-1797961875002 
+[2026-12-22T17:51:15.017Z] [ERROR] Network error fetching DexScreener API: fetch failed 
+[2026-12-22T17:51:15.019Z] [INFO] Watcher cycle watcher-1797961875002 completed with 0 findings. 
+[2026-12-22T18:06:14.956Z] [INFO] Starting Watcher cycle watcher-1797962774954 
+[2026-12-22T18:06:14.981Z] [ERROR] Network error fetching DexScreener API: fetch failed 
+[2026-12-22T18:06:14.982Z] [INFO] Watcher cycle watcher-1797962774954 completed with 0 findings. 
+[2026-12-22T18:06:14.986Z] [INFO] Starting Auditor cycle auditor-1797962774986 
+[2026-12-22T18:06:14.990Z] [ERROR] Network error fetching SonarQube results: fetch failed 
+[2026-12-22T18:06:14.990Z] [INFO] Auditor cycle auditor-1797962774986 completed with 0 findings and 1 proposals. 
+[2026-12-22T18:21:14.935Z] [INFO] Starting Watcher cycle watcher-1797963674935 
+[2026-12-22T18:21:14.952Z] [ERROR] Network error fetching DexScreener API: fetch failed 
+[2026-12-22T18:21:14.953Z] [INFO] Watcher cycle watcher-1797963674935 completed with 0 findings. 
+[2026-12-22T18:36:14.961Z] [INFO] Starting Watcher cycle watcher-1797964574961 
+[2026-12-22T18:36:14.971Z] [ERROR] Network error fetching DexScreener API: fetch failed 
+[2026-12-22T18:36:14.972Z] [INFO] Watcher cycle watcher-1797964574961 completed with 0 findings. 
+[2026-12-22T18:51:14.947Z] [INFO] Starting Watcher cycle watcher-1797965474947 
+[2026-12-22T18:51:14.955Z] [ERROR] Network error fetching DexScreener API: fetch failed 
+[2026-12-22T18:51:14.956Z] [INFO] Watcher cycle watcher-1797965474947 completed with 0 findings. 
+[2026-12-22T19:06:14.928Z] [INFO] Starting Watcher cycle watcher-1797966374928 
+[2026-12-22T19:06:14.935Z] [ERROR] Network error fetching DexScreener API: fetch failed 
+[2026-12-22T19:06:14.936Z] [INFO] Watcher cycle watcher-1797966374928 completed with 0 findings. 
+[2026-12-22T19:06:14.940Z] [INFO] Starting Auditor cycle auditor-1797966374940 
+[2026-12-22T19:06:14.952Z] [ERROR] Network error fetching SonarQube results: fetch failed 
+[2026-12-22T19:06:14.952Z] [INFO] Auditor cycle auditor-1797966374940 completed with 0 findings and 1 proposals. 
+[2026-12-22T19:21:14.969Z] [INFO] Starting Watcher cycle watcher-1797967274969 
+[2026-12-22T19:21:14.992Z] [ERROR] Network error fetching DexScreener API: fetch failed 
+[2026-12-22T19:21:14.996Z] [INFO] Watcher cycle watcher-1797967274969 completed with 0 findings. 
+[2026-12-22T19:36:14.937Z] [INFO] Starting Watcher cycle watcher-1797968174936 
+[2026-12-22T19:36:14.945Z] [ERROR] Network error fetching DexScreener API: fetch failed 
+[2026-12-22T19:36:14.946Z] [INFO] Watcher cycle watcher-1797968174936 completed with 0 findings. 
+[2026-12-22T19:51:14.947Z] [INFO] Starting Watcher cycle watcher-1797969074947 
+[2026-12-22T19:51:14.959Z] [ERROR] Network error fetching DexScreener API: fetch failed 
+[2026-12-22T19:51:14.960Z] [INFO] Watcher cycle watcher-1797969074947 completed with 0 findings. 
+[2026-12-22T20:06:14.991Z] [INFO] Starting Watcher cycle watcher-1797969974991 
+[2026-12-22T20:06:15.006Z] [ERROR] Network error fetching DexScreener API: fetch failed 
+[2026-12-22T20:06:15.007Z] [INFO] Watcher cycle watcher-1797969974991 completed with 0 findings. 
+[2026-12-22T20:06:15.015Z] [INFO] Starting Auditor cycle auditor-1797969975014 
+[2026-12-22T20:06:15.019Z] [ERROR] Network error fetching SonarQube results: fetch failed 
+[2026-12-22T20:06:15.019Z] [INFO] Auditor cycle auditor-1797969975014 completed with 0 findings and 1 proposals. 
+[2026-12-22T20:21:15.017Z] [INFO] Starting Watcher cycle watcher-1797970875017 
+[2026-12-22T20:21:15.028Z] [ERROR] Network error fetching DexScreener API: fetch failed 
+[2026-12-22T20:21:15.028Z] [INFO] Watcher cycle watcher-1797970875017 completed with 0 findings. 
+[2026-12-22T20:36:14.999Z] [INFO] Starting Watcher cycle watcher-1797971774998 
+[2026-12-22T20:36:15.009Z] [ERROR] Network error fetching DexScreener API: fetch failed 
+[2026-12-22T20:36:15.010Z] [INFO] Watcher cycle watcher-1797971774998 completed with 0 findings. 
+[2026-12-22T20:51:14.979Z] [INFO] Starting Watcher cycle watcher-1797972674979 
+[2026-12-22T20:51:14.989Z] [ERROR] Network error fetching DexScreener API: fetch failed 
+[2026-12-22T20:51:14.990Z] [INFO] Watcher cycle watcher-1797972674979 completed with 0 findings. 
+[2026-12-22T21:06:15.018Z] [INFO] Starting Watcher cycle watcher-1797973575018 
+[2026-12-22T21:06:15.026Z] [ERROR] Network error fetching DexScreener API: fetch failed 
+[2026-12-22T21:06:15.026Z] [INFO] Watcher cycle watcher-1797973575018 completed with 0 findings. 
+[2026-12-22T21:06:15.031Z] [INFO] Starting Auditor cycle auditor-1797973575031 
+[2026-12-22T21:06:15.041Z] [ERROR] Network error fetching SonarQube results: fetch failed 
+[2026-12-22T21:06:15.042Z] [INFO] Auditor cycle auditor-1797973575031 completed with 0 findings and 1 proposals. 
+[2026-12-22T21:21:15.038Z] [INFO] Starting Watcher cycle watcher-1797974475038 
+[2026-12-22T21:21:15.052Z] [ERROR] Network error fetching DexScreener API: fetch failed 
+[2026-12-22T21:21:15.053Z] [INFO] Watcher cycle watcher-1797974475038 completed with 0 findings. 
+[2026-12-22T21:36:15.052Z] [INFO] Starting Watcher cycle watcher-1797975375051 
+[2026-12-22T21:36:15.059Z] [ERROR] Network error fetching DexScreener API: fetch failed 
+[2026-12-22T21:36:15.060Z] [INFO] Watcher cycle watcher-1797975375051 completed with 0 findings. 
+[2026-12-22T21:51:15.056Z] [INFO] Starting Watcher cycle watcher-1797976275056 
+[2026-12-22T21:51:15.062Z] [ERROR] Network error fetching DexScreener API: fetch failed 
+[2026-12-22T21:51:15.063Z] [INFO] Watcher cycle watcher-1797976275056 completed with 0 findings. 
+[2026-12-22T22:06:15.076Z] [INFO] Starting Watcher cycle watcher-1797977175076 
+[2026-12-22T22:06:15.085Z] [ERROR] Network error fetching DexScreener API: fetch failed 
+[2026-12-22T22:06:15.086Z] [INFO] Watcher cycle watcher-1797977175076 completed with 0 findings. 
+[2026-12-22T22:06:15.089Z] [INFO] Starting Auditor cycle auditor-1797977175088 
+[2026-12-22T22:06:15.095Z] [ERROR] Network error fetching SonarQube results: fetch failed 
+[2026-12-22T22:06:15.096Z] [INFO] Auditor cycle auditor-1797977175088 completed with 0 findings and 1 proposals. 
+[2026-12-22T22:21:15.085Z] [INFO] Starting Watcher cycle watcher-1797978075085 
+[2026-12-22T22:21:15.107Z] [ERROR] Network error fetching DexScreener API: fetch failed 
+[2026-12-22T22:21:15.108Z] [INFO] Watcher cycle watcher-1797978075085 completed with 0 findings. 
+[2026-12-22T22:36:15.057Z] [INFO] Starting Watcher cycle watcher-1797978975057 
+[2026-12-22T22:36:15.067Z] [ERROR] Network error fetching DexScreener API: fetch failed 
+[2026-12-22T22:36:15.067Z] [INFO] Watcher cycle watcher-1797978975057 completed with 0 findings. 
+[2026-12-22T22:51:15.086Z] [INFO] Starting Watcher cycle watcher-1797979875085 
+[2026-12-22T22:51:15.093Z] [ERROR] Network error fetching DexScreener API: fetch failed 
+[2026-12-22T22:51:15.094Z] [INFO] Watcher cycle watcher-1797979875085 completed with 0 findings. 
+[2026-12-22T23:06:15.088Z] [INFO] Starting Watcher cycle watcher-1797980775087 
+[2026-12-22T23:06:15.126Z] [ERROR] Network error fetching DexScreener API: fetch failed 
+[2026-12-22T23:06:15.126Z] [INFO] Watcher cycle watcher-1797980775087 completed with 0 findings. 
+[2026-12-22T23:06:15.132Z] [INFO] Starting Auditor cycle auditor-1797980775132 
+[2026-12-22T23:06:15.134Z] [ERROR] Network error fetching SonarQube results: fetch failed 
+[2026-12-22T23:06:15.135Z] [INFO] Auditor cycle auditor-1797980775132 completed with 0 findings and 1 proposals. 
+[2026-12-22T23:07:34.898Z] [INFO] Night Auditor starting up. Mode: once 
+[2026-12-22T23:07:34.902Z] [INFO] Starting Watcher cycle watcher-1797980854901 
+[2026-12-22T23:07:35.067Z] [INFO] Watcher cycle watcher-1797980854901 completed with 26 findings. 
+[2026-12-22T23:07:35.069Z] [INFO] Starting Auditor cycle auditor-1797980855068 
+[2026-12-22T23:07:35.368Z] [INFO] Auditor cycle auditor-1797980855068 completed with 1 findings and 2 proposals. 
+[2026-12-22T23:07:35.370Z] [INFO] Morning report generated at runs/morning-report-2026-12-22.md 
+[2026-12-22T23:07:35.371Z] [INFO] Once mode complete. Exiting. 
